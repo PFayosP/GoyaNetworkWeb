@@ -189,6 +189,9 @@
       NEWS_BODY: `
       <ul style="padding-left:1.2rem; line-height:1.7;">
         <li>
+          <strong>December 2026.</strong> Our article “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, by Paula Fayos Pérez and Anita Verő, has been published in <i>Leonardo</i> (MIT Press), vol. 59, no. 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Read the article</a>.
+        </li>
+        <li>
           <strong>July 2026.</strong> The Goya Network has been presented at the <a href="https://www.eventbrite.co.uk/e/goya-network-tickets-1991696763635?aff=oddtdtcreator" target="_blank">Instituto Cervantes London</a>, in an event chaired by Manuela B. Mena Marqués.
         </li>
         <li>
@@ -210,7 +213,7 @@
       MENTIONS_BODY: `
       <h3 style="margin-top:1.5rem; margin-bottom:0.8rem;">Academic articles</h3>
       <ul style="padding-left:1.2rem; line-height:1.7;">
-        <li><strong><i>Leonardo</i> (MIT Press): forthcoming</strong> – Paula Fayos Pérez & Anita Verő, “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain” (in English).</li>
+        <li><strong><i>Leonardo</i> (MIT Press), vol. 59, no. 6 (2026)</strong> – Paula Fayos Pérez & Anita Verő, “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain” (in English) <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">(read the article)</a>.</li>
       </ul>
 
       <h3 style="margin-top:1.5rem; margin-bottom:0.8rem;">Conferences and presentations</h3>
@@ -493,6 +496,9 @@
     NEWS_TITLE: "Noticias",
     NEWS_BODY: `
     <ul style="padding-left:1.2rem; line-height:1.7;">
+        <li>
+          <strong>Diciembre de 2026.</strong> Se ha publicado nuestro artículo “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, de Paula Fayos Pérez y Anita Verő, en <i>Leonardo</i> (MIT Press), vol. 59, n.º 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Leer el artículo</a>.
+        </li>
       
         <li>
           <strong>Julio 2026.</strong> La Goya Network ha sido presentada en el <a href="https://www.eventbrite.co.uk/e/goya-network-tickets-1991696763635?aff=oddtdtcreator" target="_blank">Instituto Cervantes de Londres</a>, en un evento presidido por Manuela B. Mena Marqués.
@@ -517,7 +523,7 @@
 
     <h3 style="margin-top:1.5rem; margin-bottom:0.8rem;">Artículos académicos</h3>
       <ul style="padding-left:1.2rem; line-height:1.7;">
-        <li><strong><i>Leonardo</i> (MIT Press): próximamente</strong> – Paula Fayos Pérez & Anita Verő, “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain” (en inglés).</li>
+        <li><strong><i>Leonardo</i> (MIT Press), vol. 59, n.º 6 (2026)</strong> – Paula Fayos Pérez & Anita Verő, “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain” (en inglés) <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">(leer el artículo)</a>.</li>
       </ul>
 
       <h3 style="margin-top:1.5rem; margin-bottom:0.8rem;">Conferencias y presentaciones</h3>
