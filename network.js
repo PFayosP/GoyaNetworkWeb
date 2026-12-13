@@ -189,7 +189,7 @@
       NEWS_BODY: `
       <ul style="padding-left:1.2rem; line-height:1.7;">
         <li>
-          <strong>December 2026.</strong> Our article “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, by Paula Fayos Pérez and Anita Verő, has been published in <i>Leonardo</i> (MIT Press), vol. 59, no. 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Read the article</a>.
+          <strong>December 2026.</strong> The article “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, by Paula Fayos Pérez and Anita Verő, has been published in <i>Leonardo</i> (MIT Press), vol. 59, no. 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Read the article</a>.
         </li>
         <li>
           <strong>July 2026.</strong> The Goya Network has been presented at the <a href="https://www.eventbrite.co.uk/e/goya-network-tickets-1991696763635?aff=oddtdtcreator" target="_blank">Instituto Cervantes London</a>, in an event chaired by Manuela B. Mena Marqués.
@@ -497,7 +497,7 @@
     NEWS_BODY: `
     <ul style="padding-left:1.2rem; line-height:1.7;">
         <li>
-          <strong>Diciembre de 2026.</strong> Se ha publicado nuestro artículo “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, de Paula Fayos Pérez y Anita Verő, en <i>Leonardo</i> (MIT Press), vol. 59, n.º 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Leer el artículo</a>.
+          <strong>Diciembre de 2026.</strong> Se ha publicado el artículo “The Goya Network: Mapping Goya's Impact in 19th-Century France and Spain”, de Paula Fayos Pérez y Anita Verő, en <i>Leonardo</i> (MIT Press), vol. 59, n.º 6. <a href="https://direct.mit.edu/leon/article-abstract/59/6/587/137543/The-Goya-Network-Mapping-Goya-s-Impact-in" target="_blank">Leer el artículo</a>.
         </li>
       
         <li>
