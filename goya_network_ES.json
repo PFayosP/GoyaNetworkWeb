@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-10-26",
+  "last_update": "2026-12-13",
   "nodes": [
     {
       "id": "Francisco de Goya",
@@ -6760,6 +6760,49 @@
       "image": "https://www.goyanetwork.com/images/Feillet.jpg",
       "image source": "retrato de su hermana Blanche Feillet",
       "added": "2026-10-26"
+    },
+    {
+      "id": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "also known as": "Príncipe de San Donato",
+      "label": "Demidov",
+      "life dates": "1839-1885",
+      "sex": "male",
+      "nationality": "Russian",
+      "profession": "industrialist, jurist, philanthropist, aristocrat",
+      "born in": "Fráncfort",
+      "dies in": "Florencia",
+      "parents": "el príncipe Pavel Nikolaievich Demidov y Aurora Karamzin",
+      "married to": "Maria Meshcherskaya (1867-1868); princesa Hélène Petrovna Trubetskaya (1871), que dirigió un célebre salón literario en París durante el Segundo Imperio y desempeñó un papel crucial como mediadora cuando Francia y Rusia restablecieron sus contactos diplomáticos en la década de 1870 (Manfred 1961, p.299).",
+      "children": "Elim Pavlovich Demidov (3.er príncipe de San Donato), Nikita, Aurora, Anatoly, Maria, Pavel, Elena",
+      "studies in": "San Petersburgo (Derecho, 1860)",
+      "works as": "secretario extraordinario de las delegaciones rusas en Viena y París; montero mayor imperial y consejero privado; miembro del gobierno provincial de Kiev (1869); alcalde de Kiev (1870)",
+      "portrayed by": "L. H. de Liomenil (retrato con su madre, pastel y carboncillo, década de 1840); Gustave Ricard (óleo, 1859); anónimo (fotografía, antes de 1885)",
+      "sales": [
+        "París: 21 de febrero de 1863 y 3 de marzo de 1870.",
+        "Villa de Florencia: marzo de 1880. [Enlace a Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k6472418s/)"
+      ],
+      "interest in Spanish art": "la colección familiar incluía el <i>Felipe IV</i> de Velázquez, hoy en la National Gallery.",
+      "art collection": [
+        "La colección familiar incluía obras de Eugène Delacroix (<i>Cristóbal Colón y su hijo en La Rábida</i>), Paul Delaroche (<i>La ejecución de Lady Jane Grey</i>, National Gallery, adquirida por Anatoly en el Salón de París de 1834), François Marius Granet, Hans Memling, Rubens, Vermeer (<i>El geógrafo</i>, adquirido en 1872), Canova (<i>Madame Mère</i>) y Velázquez (<i>Felipe IV</i>, National Gallery).",
+        "En la década de 1860 tuvo que vender su mansión de París junto con sus colecciones de arte para aliviar las deudas familiares.",
+        "Una parte importante de la colección Demidov, instalada en 14 salas de San Donato, se dispersó en una serie de ventas y subastas públicas. Entre ellas figuraban obras del “musée napoléonien” creado en la isla de Elba por Anatoly Nikolaievich Demidov, 1.er príncipe de San Donato, así como recuerdos que en gran parte le había transferido su suegro, Jérôme Bonaparte (Wikipedia).",
+        "Como filántropo, fundó escuelas, universidades, bibliotecas, hospitales y farmacias. También contribuyó a completar la catedral de Santa Maria del Fiore de Florencia."
+      ],
+      "awards/decorations": "montero mayor, Rusia, 1871; Orden de San Mauricio y San Lázaro, Italia; Orden de la Corona de Italia, Italia; ciudadano honorario de Florencia, Italia; Orden Imperial de San Estanislao, Rusia, 1.ª clase",
+      "in Paris": "c.1859-c.1867; 1869",
+      "lives in": "París; Florencia",
+      "address": "Villa San Donato (Florencia); Villa Pratolino (Villa Demidoff)",
+      "curiosities": [
+        "Tenía un carácter volátil y llegó a batirse en duelo con un español, un asunto que su madre tuvo que zanjar.",
+        "Tenía problemas con el juego. Para pagar sus enormes deudas, su madre tuvo que vender el diamante Le Grand Sancy por 100.000 libras (c. 6 millones de libras de 2017).",
+        "El suegro de su tío (Anatoly Nikoláievich Demídov, 1.er príncipe de San Donato) era Jérôme Bonaparte."
+      ],
+      "author of": "en 1883 publicó <i>La cuestión judía en Rusia</i>, en defensa de la población judía",
+      "bibliography": "Katri Lehto, <i>Karamzin, Aurora (1808-1902) - influential social figure, lady-in-waiting at the Imperial Court, philanthropist</i>, National Biography of Finland, The Finnish Literature Society, 1997; A. Z. Manfred, <i>Essays on the History of France of the 18th-20th Centuries</i>, Academia de Ciencias de la URSS, 1961.",
+      "websites": "[Colección Demidov](https://en.wikipedia.org/wiki/Demidov_Collection); [Wikisource](https://ru.wikisource.org/wiki/%D0%A0%D0%91%D0%A1/%D0%92%D0%A2/%D0%94%D0%B5%D0%BC%D0%B8%D0%B4%D0%BE%D0%B2,_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%87)",
+      "image": "https://www.goyanetwork.com/images/Demidov.jpg",
+      "image source": "retrato de Gustave Ricard, 1859",
+      "added": "2026-12-13"
     }
   ],
   "edges": [
