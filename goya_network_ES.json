@@ -6782,6 +6782,7 @@
         "Villa de Florencia: marzo de 1880. [Enlace a Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k6472418s/)"
       ],
       "interest in Spanish art": "la colección familiar incluía el <i>Felipe IV</i> de Velázquez, hoy en la National Gallery.",
+      "collector of Goya's works": "poseía una edición de lujo de los 4 últimos <i>Disparates</i> de Goya, publicados por primera vez en <i>L'Art</i> en 1877: 'Lluvia de toros', 'Otras leyes para el pueblo', '¡Qué guerrero!' y 'Una reina del circo'. Incluye 4 estampaciones distintas de cada plancha (papel japón, tinta roja, vitela y papel normal), junto con el artículo de Charles Yriarte. Este ejemplar de bibliófilo fue adquirido por el Museo del Prado en diciembre de 2026; véase [enlace](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)",
       "art collection": [
         "La colección familiar incluía obras de Eugène Delacroix (<i>Cristóbal Colón y su hijo en La Rábida</i>), Paul Delaroche (<i>La ejecución de Lady Jane Grey</i>, National Gallery, adquirida por Anatoly en el Salón de París de 1834), François Marius Granet, Hans Memling, Rubens, Vermeer (<i>El geógrafo</i>, adquirido en 1872), Canova (<i>Madame Mère</i>) y Velázquez (<i>Felipe IV</i>, National Gallery).",
         "En la década de 1860 tuvo que vender su mansión de París junto con sus colecciones de arte para aliviar las deudas familiares.",
@@ -18306,6 +18307,13 @@
       "relationship type": "colleagues",
       "they shared": "pertenecen a la Junta de Iconografía Nacional",
       "bibliography": "Lanzarote Guiral 2016; Xavier de Salas, 'Sobre la bibliografía de Goya (la polémica Carderera-Cruzada Villaamil)', <i>Archivo Español de Arte</i>, vol.36, no.141, pp.47-64."
+    },
+    {
+      "_edge_id": "Demidov-Yriarte",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Charles Yriarte",
+      "connection_level": "secondary",
+      "collector of Goya's works": "Demidov poseía un ejemplar de lujo único de los 4 últimos <i>Disparates</i> de Goya tal como se publicaron por primera vez en <i>L'Art</i> en 1877, junto con el artículo de Charles Yriarte que los acompañaba. Incluye 4 estampaciones distintas de cada plancha (papel japón, tinta roja, vitela y papel normal). Este ejemplar de bibliófilo fue adquirido por el Museo del Prado en diciembre de 2026; véase [enlace](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)"
     }
   ]
 }
