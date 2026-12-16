@@ -6828,6 +6828,7 @@
       "copies after Goya": ["1867 ilustraciones a partir de obras de Goya para la monografía de Charles Yriarte <i>Goya, sa vie, son œuvre</i> (con Tabar y el propio Yriarte), entre ellas la <i>Maja</i>, <i>La lámpara del diablo</i> y <i>Saturno</i>.", "1877 dibujo a partir de la Pintura negra de Goya que representa a Leocadia Zorrilla, estampado por Sotain, en el artículo de Charles Yriarte 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3) (Fayos Pérez 2024, p.374)."],
       "exhibitions": "Salón, 1878-1890: primero una acuarela, después pinturas y grabados (base de datos de los Salones del Musée d'Orsay, n.º 48418)",
       "lives in": "París; Dammartin-sur-Tigeaux (lugar llamado La Fontaine, censos de 1906 y 1911)",
+      "in Spain": "Madrid (otoño de 1866, ¿hasta el 5 de noviembre?), presumiblemente para dibujar obras de Goya para <i>Goya, sa vie, son œuvre</i> (1867) de Charles Yriarte; Madrazo anotó su partida en su diario (AMNP Agenda-diario de Federico de Madrazo 1866, sig. AP:17, no.27)",
       "portrayed by": "Étienne Carjat, fotografía (Musée d'Orsay, ficha 024908); Étienne Carjat, fotografía en formato tarjeta de visita, 1861 (registrada en BnF data en <i>[Recueil. Œuvre d'Étienne Carjat. Photos-cartes de visite. Portraits identifiés : lettre B]</i>, no localizada en el álbum digitalizado)",
       "museum collections": "Musée d'Art et d'Histoire, Ginebra (retratos de Corot, Courbet y Millet para <i>L'Art</i>, 1882; <i>Ours noirs</i>, 1848)",
       "bibliography": "Fayos Pérez 2024, Apéndice II",
@@ -18417,7 +18418,7 @@
       "to": "Charles Yriarte",
       "connection_level": "direct?",
       "relationship type": "colaboradores (ilustrador-autor)",
-      "collaborations": ["1867 Bocourt ilustró, con Tabar y el propio Yriarte, la monografía de Yriarte <i>Goya, sa vie, son œuvre</i>.", "1877 Bocourt dibujó la Pintura negra de Goya que representa a Leocadia Zorrilla para el artículo de Yriarte 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3)."],
+      "collaborations": ["1866 ambos estuvieron en Madrid preparando la monografía de 1867: Yriarte hasta el 13 de septiembre, Bocourt (presumiblemente) hasta el 5 de noviembre, según el diario de Federico de Madrazo (AMNP Agenda-diario de Federico de Madrazo 1866, sig. AP:17).", "1867 Bocourt ilustró, con Tabar y el propio Yriarte, la monografía de Yriarte <i>Goya, sa vie, son œuvre</i>.", "1877 Bocourt dibujó la Pintura negra de Goya que representa a Leocadia Zorrilla para el artículo de Yriarte 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3)."],
       "they shared": "ambos trabajaron para <i>Le Monde illustré</i> y <i>L'Art</i>",
       "bibliography": "Fayos Pérez 2024, p.374"
     },
@@ -18499,6 +18500,18 @@
         "1891 BnF data registra de nuevo un retrato 'Pauline Viardot-Garcia' de Bocourt, Tourfaut y Sotain; como Sotain murió en 1874, probablemente es una reimpresión de la plancha de 1871."
       ],
       "websites": "[BnF data](https://data.bnf.fr/en/ark:/12148/cb147924549)"
+    },
+    {
+      "_edge_id": "F. Madrazo-Bocourt",
+      "from": "Federico de Madrazo",
+      "to": "Étienne-Gabriel Bocourt",
+      "connection_level": "direct?",
+      "relationship type": "¿conocidos?",
+      "know each other since": "al menos desde 1866",
+      "interactions": [
+        "1866, 5 de noviembre (Madrid): Madrazo anota en su diario que Bocourt se marchó de Madrid sin despedirse de él, lo que sugiere que se habían tratado durante la estancia de Bocourt, probablemente a través de Charles Yriarte (AMNP Agenda-diario de Federico de Madrazo 1866, sig. AP:17, no.27). Identificación con Étienne-Gabriel Bocourt muy probable, pero no confirmada."
+      ],
+      "archives": "AMNP"
     }
   ]
 }
