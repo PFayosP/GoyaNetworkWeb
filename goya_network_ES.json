@@ -1167,9 +1167,10 @@
       "studies in": "École nationale supérieure des beaux-arts; Lycée Louis-le-Grand; Lycée Pierre-Corneille de Rouen",
       "member of": [
         "Société héliographique (desde 1851): la primera de su tipo dedicada a la fotografía",
-        "La Société Nationales de Beaux-Arts es fundada por Théophile Gautier y Louis Martinet en 1862. El comité incluye a Eugène Delacroix, Carrier-Belleuse y Puvis de Chavannes. Entre los expositores , se encontraban Léon Bonnat, Jean-Baptiste Carpeaux, Charles-François Daubigny, Gustave Doré y Édouard Manet. Tras la muerte de Delacroix, la SNBA organizó una exposición retrospectiva de su obra (1864)"
+        "La Société Nationales de Beaux-Arts es fundada por Théophile Gautier y Louis Martinet en 1862. El comité incluye a Eugène Delacroix, Carrier-Belleuse y Puvis de Chavannes. Entre los expositores , se encontraban Léon Bonnat, Jean-Baptiste Carpeaux, Charles-François Daubigny, Gustave Doré y Édouard Manet. Tras la muerte de Delacroix, la SNBA organizó una exposición retrospectiva de su obra (1864)",
+        "Académie des Beaux-Arts (elegido en enero de 1857, en su séptimo intento; lamentó ante Constant Dutilleux que llegara demasiado tarde para tener un taller y formar alumnos)"
       ],
-      "journal": "de 1822 a 1824, y luego de 1847 a 1863",
+      "journal": "de 1822 a 1824, y luego de 1847 a 1863; primera edición publicada en la primavera de 1893, a cargo de Paul Flat y René Piot (alumno de Pierre Andrieu, ayudante de Delacroix en Saint-Sulpice)",
       "in Spain": "en 1832 (Cádiz, Sevilla): 'Tout Goya palpitait autour de moi'.",
       "trips": "Inglaterra (1825); España, Marruecos y Argelia (1832)",
       "knows Goya's works": "hacia 1819, a través de Ferdinand Guillemardet (Lipschutz 1972, p.10)",
@@ -1178,15 +1179,17 @@
       "influenced by": "Géricault, Antoine-Jean Gros, Pierre Paul Rubens, Francisco de Goya",
       "decorations/awards": "Caballero de la Légion d'honneur (1831); Comendador de la Legión de Honor (1855)",
       "portrayed by": "Eugène Delacroix/Géricault, c.1816, Rouen (pintura al óleo); Nadar, 1858 (fotografía)",
-      "curiosities": "se interesó por la fotografía desde 1851 y encargó al fotógrafo Eugène Durieu una serie de fotografías de modelos desnudos (masculinos y femeninos)",
+      "curiosities": "se interesó por la fotografía desde 1851 y encargó al fotógrafo Eugène Durieu una serie de fotografías de modelos desnudos (masculinos y femeninos). El monumento a Delacroix de Jules Dalou en el Jardín de Luxemburgo se inauguró el 5 de octubre de 1890. Maurice Denis, Paul Signac, Émile Bernard y Édouard Vuillard, que descubrieron su <i>Journal</i> con poco más de veinte años, fundaron después el Musée Delacroix, salvando su último taller de la destrucción.",
       "sales": "1864, 22-29 de febrero (L.838a)",
       "exhibitions": [
+        "Salón: desde 1822 (<i>Dante et Virgile aux Enfers</i>, 1822).",
+        "1885, primavera, París, École des Beaux-Arts: exposición para recaudar fondos para un monumento a Delacroix, con prefacio del catálogo de Paul Mantz ([Musée Delacroix](https://www.musee-delacroix.fr/delacroix-s-influence)).",
         "1930 París, Louvre: <i>Exposición Eugène Delacroix: pinturas, acuarelas, pasteles, dibujos, grabados, documentos</i>. Incluía algunos dibujos basados en los <i>Caprichos</i> de Goya (no.746-750, 786) (véase Fayos Pérez 2024, Apéndice III: D3, D5, D7-10). [Bibliotecas patrimoniales de París](https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000047979?posInSet=14&queryId=6b943859-d29e-4da6-ae1e-858ebfab4611)",
         "1963 Burdeos: <i>Delacroix: ses maîtres, ses amis, ses élèves</i> (Gilberte Martin-Méry)",
         "Últimos años: 2018 París (Louvre), Allard & Fabre"
       ],
       "bibliography": "Fayos Pérez 2024; Fayos Pérez 2019; Sébastien Allard et al., catálogo de la exposición de 2018, Louvre; Arlette Sérullaz (comisaria), <i>Delacroix et les compagnons de sa jeunesse</i>, 2007-2008, [dossier de exposición](https://www.musee-delacroix.fr/IMG/pdf/dp_compagnonsDelacroix.pdf); Maurice Sérullaz, 1989, <i>Delacroix</i>; Achille Piron, <i>Eugène Delacroix raconté par lui-même</i>, 1865",
-      "websites": "[Museo Nacional Eugène Delacroix](https://www.musee-delacroix.fr/fr/); [Louvre](https://arts-graphiques.louvre.fr/detail/artistes/1/764-DELACROIX-Eugene)",
+      "websites": "[Museo Nacional Eugène Delacroix](https://www.musee-delacroix.fr/fr/); [Louvre](https://arts-graphiques.louvre.fr/detail/artistes/1/764-DELACROIX-Eugene); [Musée Delacroix, 'La influencia de Delacroix' (en inglés)](https://www.musee-delacroix.fr/delacroix-s-influence)",
       "authorities": {
         "wikidata": "https://www.wikidata.org/wiki/Q33477",
         "getty ulan": "http://vocab.getty.edu/page/ulan/500115509",
@@ -13620,7 +13623,7 @@
       "from": "Eugène Delacroix",
       "to": "Paul Mantz",
       "connection_level": "secondary?",
-      "influencia": "Mantz fue un defensor de la obra de Delacroix en sus artículos periodísticos y ensayos. Mantz organizó una exposición sobre Delacroix en 1885"
+      "influence": "Mantz fue un defensor de la obra de Delacroix en sus artículos periodísticos y ensayos. Mantz organizó una exposición sobre Delacroix en 1885. En la primavera de 1885 Mantz escribió el prefacio del catálogo de la exposición de Delacroix en la École des Beaux-Arts, organizada para recaudar fondos para un monumento: 'the great painter, the great poet to whom we shall erect a deserved and belated monument' ([Musée Delacroix](https://www.musee-delacroix.fr/delacroix-s-influence))"
     },
     {
       "_edge_id": "Burty-Mantz",
