@@ -1923,7 +1923,7 @@
       "children": "Léopold Hugo, Léopoldine Hugo, Charles Hugo, François-Victor Hugo, Adèle Hugo",
       "married to": "Adèle Foucher (1822)",
       "profession": "writer, essayist, novelist, playwright, poet, politician",
-      "writer of": [
+      "author of": [
         "Crítica de arte: Prefacio de <i>Cromwell</i> (obra de teatro) (1827)",
         "Poesía: <i>Odes et ballades</i> (1828); <i>Les Orientales</i> (1829): ilustrado por Louis Boulanger; <i>Les Feuilles d'automne</i> (1831); <i>Torquemada</i> (1869)",
         "Obras de teatro: Hernani (1830): ambientada en España; Marion Delorme (1831); Le roi s'amuse (1832: prohibida); Ruy Blas (1838)",
@@ -2337,7 +2337,7 @@
       },
       "image": "https://www.goyanetwork.com/images/Balzac.jpg",
       "image source": "daguerrotipo de Bisson, 1842",
-      "última_modificación": "28-08-2025"
+      "last_modified": "28-08-2025"
     },
     {
       "id": "Gustave Doré",
@@ -2501,7 +2501,7 @@
       "image": "https://www.goyanetwork.com/images/Johannot_Tony.jpg",
       "image source": "Litografía de Gigoux (¿década de 1830?)",
       "added": "2025-09-10",
-      "última_modificación": "10-09-2025"
+      "last_modified": "10-09-2025"
     },
     {
       "id": "Charles Nodier",
@@ -2593,7 +2593,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q727056",
         "bnf": "https://data.bnf.fr/fr/ark:/12148/cb11898340j"
       },
-      "represented by": "artista desconocido, óleo sobre lienzo",
+      "portrayed by": "artista desconocido, óleo sobre lienzo",
       "image": "https://www.goyanetwork.com/images/Custine.jpg"
     },
     {
@@ -3291,7 +3291,7 @@
       "bibliography": "Fayos Pérez 2020; Lanzarote Guiral 2016; B. Bouvier, <i>L'édition d'architecture à Paris au XIXe siècle: les maisons Bance et Morel et la presse architecturale</i>, 2004",
       "image": "https://www.goyanetwork.com/images/Carresse_AI.jpg",
       "image source": "Generada por IA (DeepAI) porque no se conoce ningún retrato",
-      "última_modificación": "2025-09-04"
+      "last_modified": "2025-09-04"
     },
     {
       "id": "Charles Yriarte",
@@ -3537,7 +3537,7 @@
       "image": "https://www.goyanetwork.com/images/Perez_Villaamil.jpg",
       "image source": "Retrato de Ghémar, 1850",
       "added": "2025-08-06",
-      "última_modificación": "2025-09-04"
+      "last_modified": "2025-09-04"
     },
     {
       "id": "Henri Regnault",
@@ -4051,7 +4051,7 @@
       "portrayed by": "Frédéric Bazille, 1867, óleo, Museo de Orsay (DL 1970 3); Henri Fantin-Latour, 1870 (<i>Un atelier aux Batignolles</i>); anónimo, c.1875, fotografía, Museo de Orsay; autorretrato, 1876, Museo de Arte Fogg; desconocido, 1900, fotografía; Dornac, c.1910, fotografía; Marie-Félix Hippolyte-Lucas, 1919, óleo (ubicación desconocida)",
       "bibliography": "Fayos Pérez 2026, 'Goya y el retrato satírico'; Pereda, 2024; Anne Distel, 'Pierre-Auguste Renoir ¿un viaje a España?', en <i>Del realismo al impresionismo</i>, 2014, pp.191-214; John House, Pasión por Renoir. La colección del Sterling and Francine Clark Art Institute, 2010, Prado (cat. exp.); Anne Distel, <i>Renoir</i>, 2009; Tinterow 2003; García Felguera 1991; Henri Perruchot, <i>La vie de Renoir</i>, 1964; François Fosca, <i>Renoir</i>, 1923; Ambroise Vollard, Pierre-Auguste Renoir (1841-1919): Sa vie et son œuvre, 1919, publicado anteriormente en 'Entretiens avec Renoir sur la peinture', <i>L'Art et les artistes</i>, vol.23, 1919, pp.28-43.",
       "websites": "[Impressionnismes.fr](https://impressionnismes.fr/personalite/auguste-renoir/)",
-      "conferences/seminar": "Anne Distel, <i>Pierre-Auguste Renoir ¿un viaje a España?</i> (en francés), ciclo de conferencias 2013-2014 en el Museo del Prado, [YouTube](https://www.youtube.com/watch?v=hc8tZm9pfk0&t=263s).",
+      "conferences/seminars": "Anne Distel, <i>Pierre-Auguste Renoir ¿un viaje a España?</i> (en francés), ciclo de conferencias 2013-2014 en el Museo del Prado, [YouTube](https://www.youtube.com/watch?v=hc8tZm9pfk0&t=263s).",
       "curiosities": "estudia música con Charles Gounod hacia 1862",
       "archives": "Archivos departamentales de Yvelines (166J, Ms 9276, 13283-13289, 8s, 1897-1914)",
       "authorities": {
@@ -5453,7 +5453,7 @@
       "exhibitions": "París 2023, Trésors en noir & blanc. Estampes du Petit Palais de Dürer à Toulouse-Lautrec, Petit Palais",
       "websites": "(Petit Palais) [https://www.petitpalais.paris.fr/en/content/catalogues-des-collections-de-1897-1936]",
       "archives": "Bibliotecas de Ruan",
-      "represented by": "Fix-Masseau, 1904, escultura, Petit Palais (SDUT1340)",
+      "portrayed by": "Fix-Masseau, 1904, escultura, Petit Palais (SDUT1340)",
       "image": "https://www.goyanetwork.com/images/Dutuit_Eugene.jpg",
       "image source": "Escultura de Fix-Masseau",
       "added": "2025-07-20"
@@ -8549,14 +8549,13 @@
       "to": "Gumersinda Goicoechea",
       "connection_level": "direct",
       "relationship type": "cónyuges; marido y mujer",
-      "casados en": "1805",
+      "married in": "1805",
       "children": "Mariano Goya",
       "strength": 1
     },
     {
       "_edge_id": "Gumersinda-Josefa Bayeu",
       "from": "Josefa Bayeu",
-      "con": "Gumersinda Goicoechea",
       "connection_level": "direct",
       "relationship type": "familiares; suegra, nuera",
       "to": "Gumersinda Goicoechea"
@@ -8677,7 +8676,7 @@
       "relationship type": "amigos",
       "know each other since": "al menos desde 1833",
       "portraits": "1834, dibujo (Prado); 1836, dibujo (BNE)",
-      "compartido": [
+      "shared": [
         "1833 Primer viaje de Federico a París: conocen al Baron Taylor y a Adrien Dauzats",
         "1836 ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón)"
       ]
@@ -8689,7 +8688,7 @@
       "connection_level": "direct",
       "relationship type": "¿amigos?",
       "know each other since": "al menos desde 1836",
-      "compartido": "en 1836 ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón)"
+      "shared": "en 1836 ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón)"
     },
     {
       "_edge_id": "Pedro de Madrazo-V. Masarnau",
@@ -8698,7 +8697,7 @@
       "connection_level": "direct",
       "relationship type": "¿amigos?",
       "know each other since": "al menos desde 1836",
-      "compartido": "en 1836 ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón)"
+      "shared": "en 1836 ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón)"
     },
     {
       "_edge_id": "S. Masarnau-V. Masarnau",
@@ -8706,7 +8705,7 @@
       "to": "Santiago Masarnau",
       "connection_level": "direct",
       "relationship type": "parientes: hermanos",
-      "compartido": "ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón) en 1836",
+      "shared": "ambos se alistaron en los granaderos de la Milicia Nacional de Madrid (6.º Batallón) en 1836",
       "collaborations": "fundaron el Colegio de Massarnau en 1841 en Madrid",
       "strength": 1
     },
@@ -8727,7 +8726,7 @@
       "connection_level": "direct",
       "relationship type": "mecenazgo",
       "know each other since": "al menos desde 1810",
-      "vínculo con Goya": "mecenas, coleccionista, intérprete y difusor de su obra (véase el nodo de Llorente)",
+      "link to Goya": "mecenas, coleccionista, intérprete y difusor de su obra (véase el nodo de Llorente)",
       "portraits": "1810-11 [Museo de Arte de São Paulo MASP.00176](https://masp.org.br/en/collections/works/portrait-of-don-juan-antonio-llorente)",
       "strength": 2
     },
@@ -8738,7 +8737,7 @@
       "connection_level": "direct",
       "relationship type": "compañeros de trabajo; ¿amigos?",
       "know each other since": "al menos desde 1793",
-      "compartido": "mentalidad liberal y reformista. En 1797, Jovellanos citó el informe de Llorente sobre la Inquisición en <i>Representación al Rey sobre el tribunal de la Inquisición</i>, lo que contribuyó a su posterior detención"
+      "shared": "mentalidad liberal y reformista. En 1797, Jovellanos citó el informe de Llorente sobre la Inquisición en <i>Representación al Rey sobre el tribunal de la Inquisición</i>, lo que contribuyó a su posterior detención"
     },
     {
       "_edge_id": "Jovellanos-Moratín",
@@ -8928,7 +8927,6 @@
     {
       "_edge_id": "Carlos III-Romana",
       "from": "Marquis of La Romana",
-      "hasta": "Carlos III",
       "connection_level": "direct",
       "relationship type": "empleador-empleado (Guardia Marina en 1775)",
       "to": "Carlos III"
@@ -9074,7 +9072,7 @@
       "to": "Luis Paret",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "mecenazgo": "<i>Jura de Fernando VII como príncipe de Asturias</i> (1791, Prado)",
+      "employment/patronage": "<i>Jura de Fernando VII como príncipe de Asturias</i> (1791, Prado)",
       "strength": 3
     },
     {
@@ -9533,7 +9531,7 @@
       "to": "Manuel Godoy",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "un retrato (1801) y las dos 'Majas': la [<i>Maja desnuda</i> (1795-1800)](https://www.museodelprado.es/coleccion/obra-de-arte/la-maja-desnuda/65953b93-323e-48fe-98cb-9d4b15852b18) y la [<i>Maja vestida</i> (1800-07)](https://www.museodelprado.es/coleccion/obra-de-arte/la-maja-vestida/a3121efc-6924-454c-8a9f-e4320f26d3d0), ahora en el Prado. Probablemente Goya fue acusado ante la Inquisición por culpa de la <i>Maja desnuda</i>. Se ha especulado mucho sobre la identidad de la modelo de las 'Majas', sobre todo en relación con la supuesta (y espuria) relación amorosa del pintor con la duquesa de Alba; otros apuntaban a la amante y segunda esposa de Godoy, Pepita Tudó. Sin embargo, lo más probable es que las 'Majas' sean una idealización creada por el artista.",
+      "commissions": "un retrato (1801) y las dos 'Majas': la [<i>Maja desnuda</i> (1795-1800)](https://www.museodelprado.es/coleccion/obra-de-arte/la-maja-desnuda/65953b93-323e-48fe-98cb-9d4b15852b18) y la [<i>Maja vestida</i> (1800-07)](https://www.museodelprado.es/coleccion/obra-de-arte/la-maja-vestida/a3121efc-6924-454c-8a9f-e4320f26d3d0), ahora en el Prado. Probablemente Goya fue acusado ante la Inquisición por culpa de la <i>Maja desnuda</i>. Se ha especulado mucho sobre la identidad de la modelo de las 'Majas', sobre todo en relación con la supuesta (y espuria) relación amorosa del pintor con la duquesa de Alba; otros apuntaban a la amante y segunda esposa de Godoy, Pepita Tudó. Sin embargo, lo más probable es que las 'Majas' sean una idealización creada por el artista.",
       "mentions": "Godoy menciona a Goya tres veces en sus Memorias, incluyendo una mención a los <i>Caprichos</i> (véase el nodo de Godoy)",
       "portraits": "1801, [RABASF 0670](https://www.academiacolecciones.com/pinturas/inventario.php?id=0670)",
       "strength": 3
@@ -9789,7 +9787,7 @@
       "to": "María Cristina de Borbón-Dos Sicilias",
       "connection_level": "direct",
       "relationship type": "empleador-empleado",
-      "empleo/patrocinio": "Martínez de la Rosa es elegido para formar gobierno en 1834-35",
+      "employment/patronage": "Martínez de la Rosa es elegido para formar gobierno en 1834-35",
       "strength": 3
     },
     {
@@ -9821,7 +9819,7 @@
       "to": "Pierre Lacour fils",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "coincidieron en Burdeos. Probablemente Goya le pidió a Lacour que enseñara a Rosario Weiss"
+      "shared": "coincidieron en Burdeos. Probablemente Goya le pidió a Lacour que enseñara a Rosario Weiss"
     },
     {
       "_edge_id": "GOYA-Galos",
@@ -10427,14 +10425,13 @@
       "to": "Federico de Madrazo",
       "connection_level": "direct",
       "relationship type": "cónyuges; marido-mujer",
-      "casados en": "1834",
+      "married in": "1834",
       "children": "Luisa Madrazo, Raimundo de Madrazo, Cecilia de Madrazo, Ricardo Madrazo",
       "strength": 1
     },
     {
       "_edge_id": "Luisa Garreta-R. Madrazo",
       "from": "Luisa Garreta",
-      "con": "Raimundo de Madrazo",
       "connection_level": "direct",
       "relationship type": "familiares; madre-hijo",
       "to": "Raimundo de Madrazo"
@@ -10697,7 +10694,7 @@
       "mentions": "compartían una 'amitié ambivalente faite de complicité et de méfiance' (<i>Souvenirs d'égotisme</i>, 1832, p.141).",
       "know each other since": "al menos desde 1839",
       "correspondence": "sí. Mérimée escribió: 'Jamais il n'écrivait une lettre sans signer d'un nom supposé'.",
-      "compartían": "ambos fueron profesores de la emperatriz Eugenia de Montijo",
+      "they shared": "ambos fueron profesores de la emperatriz Eugenia de Montijo",
       "collaborations": "'Correspondance inédite [de] Stendhal. Précédée d'une introduction par Prosper Mérimée', París, Michel Lévy, 1855"
     },
     {
@@ -11165,7 +11162,7 @@
       "to": "Mariano Fortuny y Madrazo",
       "connection_level": "direct",
       "relationship type": "parientes: padre-hijo",
-      "art collection": "Mariano Fortuny y Madrazo tenía obras de su padre en su colección, como  <i>Desnudo masculino de pie de frente, con la mano izquierda apoyada en un bloque de piedra</i>, c.1861, Prado D006227",
+      "collection": "Mariano Fortuny y Madrazo tenía obras de su padre en su colección, como  <i>Desnudo masculino de pie de frente, con la mano izquierda apoyada en un bloque de piedra</i>, c.1861, Prado D006227",
       "strength": 1
     },
     {
@@ -11380,7 +11377,7 @@
       "connection_level": "direct",
       "common friends": "Édouard Manet, Edgar Degas, Philippe Burty, Henri Fantin-Latour",
       "relationship type": "¿conocidos?",
-      "compartían": "el interés por los grabados, el arte japonés y la pertenencia a la Société du Jinglar"
+      "they shared": "el interés por los grabados, el arte japonés y la pertenencia a la Société du Jinglar"
     },
     {
       "_edge_id": "Hirsch-Manet",
@@ -11405,7 +11402,7 @@
       "relationship type": "¿amigos?",
       "common friends": "posiblemente Philippe Burty",
       "know each other since": "al menos desde 1867",
-      "compartían": "ser engraveres; el interés por el arte japonés y pertenecer a la Société du Jinglar (desde 1867)",
+      "they shared": "ser engraveres; el interés por el arte japonés y pertenecer a la Société du Jinglar (desde 1867)",
       "artworks bought/sold": "La colección de arte de Hirsch incluía grabados de Bracquemond"
     },
     {
@@ -11415,7 +11412,7 @@
       "connection_level": "direct",
       "relationship type": "¿amigos?",
       "know each other since": "al menos desde 1867",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar (desde 1867)"
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar (desde 1867)"
     },
     {
       "_edge_id": "Burty-Hirsch",
@@ -11424,8 +11421,8 @@
       "connection_level": "direct",
       "relationship type": "¿amigos?",
       "know each other since": "al menos desde 1867",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar (desde 1867)",
-      "art collection": "La colección de Burty incluía L'amour et la mort (1868), basada en el Capricho 10 de Goya, 'El amor y la muerte', British Museum [1876,0510.371](https://www.britishmuseum.org/collection/object/P_1876-0510-371); de la venta Burty, abril-mayo de 1876, lote 716 (Fayos Pérez 2024, p.185, fig. II.56; Chazal 2008, no.239, p.308)."
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar (desde 1867)",
+      "collection": "La colección de Burty incluía L'amour et la mort (1868), basada en el Capricho 10 de Goya, 'El amor y la muerte', British Museum [1876,0510.371](https://www.britishmuseum.org/collection/object/P_1876-0510-371); de la venta Burty, abril-mayo de 1876, lote 716 (Fayos Pérez 2024, p.185, fig. II.56; Chazal 2008, no.239, p.308)."
     },
     {
       "_edge_id": "Fantin-Latour-Hirsch",
@@ -11433,7 +11430,7 @@
       "to": "Henri Fantin-Latour",
       "connection_level": "direct",
       "relationship type": "¿amigos?",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar"
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar"
     },
     {
       "_edge_id": "Hirsch-Jacquemart",
@@ -11441,8 +11438,8 @@
       "to": "Jules Jacquemart",
       "connection_level": "direct",
       "relationship type": "¿amigos?",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar",
-      "art collection": "La colección de Hirsch incluía obras de Jacquemart"
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar",
+      "collection": "La colección de Hirsch incluía obras de Jacquemart"
     },
     {
       "_edge_id": "Astruc-Jacquemart",
@@ -11450,7 +11447,7 @@
       "to": "Jules Jacquemart",
       "connection_level": "direct",
       "relationship type": "¿amigos?",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar"
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar"
     },
     {
       "_edge_id": "Bracquemond-Jacquemart",
@@ -11460,7 +11457,7 @@
       "common friends": "posiblemente Philippe Burty",
       "relationship type": "¿amigos?; ¿compañeros de trabajo?",
       "know each other since": "al menos desde 1867",
-      "compartían": "ser engraveres; el interés por el arte japonés y pertenecer a la Société du Jinglar (desde 1867)"
+      "they shared": "ser engraveres; el interés por el arte japonés y pertenecer a la Société du Jinglar (desde 1867)"
     },
     {
       "_edge_id": "Fantin-Latour-Manet",
@@ -11489,7 +11486,7 @@
       "relationship type": "conocidos; ¿amigos?",
       "portraits": "en <i>Un atelier aux Batignolles</i> (1870, Orsay) de Fantin-Latour, Manet está pintando el retrato de Astruc, junto a Otto Scholderer, Pierre-Auguste Renoir, Émile Zola, Edmond Maître, Frédéric Bazille y Claude Monet.",
       "interactions": "hacia 1866-1877 en el Café Gerbois (avenida Clichy): Edgar Degas, Édouard Manet, Duranty, Émile Zola, Fantin-Latour, A. Proust, Philippe Burty, Bazille, Whistler, Auguste Renoir.",
-      "compartían": "el interés por el arte japonés y la pertenencia a la Société du Jinglar",
+      "they shared": "el interés por el arte japonés y la pertenencia a la Société du Jinglar",
       "websites": "[AGORHA](https://agorha.inha.fr/detail/569)"
     },
     {
@@ -11543,7 +11540,7 @@
       "connection_level": "direct",
       "relationship type": "amigos; maestro-alumno; retratista-modelo; familiares: cuñado, cuñada",
       "know each other since": "1868, en el Louvre (presentados por Henri Fantin-Latour)",
-      "enemistades": "Morisot decide unirse a la nueva asociación de artistas (<i>Société anonyme des artistes peintres, sculptueurs et graveurs</i>) en 1873 y dejar de enviar obras de arte al Salón, mientras que Manet permanece en los canales oficiales.",
+      "feuds": "Morisot decide unirse a la nueva asociación de artistas (<i>Société anonyme des artistes peintres, sculptueurs et graveurs</i>) en 1873 y dejar de enviar obras de arte al Salón, mientras que Manet permanece en los canales oficiales.",
       "mentions": "en consonancia con la misoginia de la época, Manet le dijo a Henri Fantin-Latour: 'Je suis de votre avis, les demoiselles Morisot sont charmantes, c'est fâcheux qu'elles ne soient pas des hommes. Cependant, elles pourraient, comme femmes, servir la cause de la peinture en épousant chacune un académicien et en mettant la discorde dans le camp de ces gâteux' (Moreau-Nélaton 1926, vol.2, t.I, p.103).",
       "portraits": "Morisot posó para <i>Le balcon</i> (1869) de Manet; <i>Berthe Morisot con un ramo de violetas</i> (1872, Orsay); <i>Berthe Morisot au soulier rose</i> (1872, Museo de Hiroshima)",
       "bibliography": "Wolohojian y Dunn 2023; Moreau-Nélaton 1926, Manet raconté par lui-même",
@@ -11956,7 +11953,7 @@
       "relationship type": "amigos",
       "collaborations": "Les Chats : histoire, mœurs, anecdotes (1869) de Champfleury incluía ilustraciones de Manet",
       "portraits": "Champfleury y Manet aparecen en Hommage à Delacroix (1864, Orsay), de Henri Fantin-Latour, junto a Louis Edmond Duranty, Fantin-Latour, Charles Baudelaire, Louis Cordier, Alphonse Legros, James Whistler, Félix Bracquemond y Albert de Balleroy",
-      "compartían": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Manet, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Manet, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Champfleury-Fantin-Latour",
@@ -11965,7 +11962,7 @@
       "connection_level": "direct",
       "relationship type": "conocidos",
       "portraits": "Champfleury aparece en la obra de Henri Fantin-Latour <i>Hommage à Delacroix</i> (1864, Orsay), junto a Édouard Manet, Louis Edmond Duranty, Fantin-Latour, Charles Baudelaire, Louis Cordier, Alphonse Legros, James Whistler, Félix Bracquemond y Albert de Balleroy",
-      "compartido": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Fantin-Latour, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Édouard Manet, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Fantin-Latour, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Édouard Manet, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Baudelaire-Champfleury",
@@ -11991,7 +11988,7 @@
       "connection_level": "direct",
       "relationship type": "conocidos",
       "portraits": "Champfleury y Bracquemond aparecen en <i>Hommage à Delacroix</i> (1864, Orsay), de Henri Fantin-Latour, junto a Édouard Manet, Charles Baudelaire, Louis Edmond Duranty, Fantin-Latour, Louis Cordier, Alphonse Legros, James Whistler y Albert de Balleroy",
-      "compartido": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Bracquemond, junto a Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Édouard Manet, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Bracquemond, junto a Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Édouard Manet, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Edmond de Goncourt, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Champfleury-Sainte-Beuve",
@@ -12028,7 +12025,7 @@
       "to": "Champfleury",
       "connection_level": "direct",
       "relationship type": "rivals",
-      "compartido": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y J. Goncourt, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Édouard Manet, Edmond de Goncourt, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y J. Goncourt, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Édouard Manet, Edmond de Goncourt, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Champfleury-E. Goncourt",
@@ -12036,7 +12033,7 @@
       "to": "Champfleury",
       "connection_level": "direct",
       "relationship type": "rivals",
-      "compartido": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y E. Goncourt, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Édouard Manet, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y E. Goncourt, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Philippe Burty, Jules de Goncourt, Édouard Manet, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Burty-Champfleury",
@@ -12044,7 +12041,7 @@
       "to": "Champfleury",
       "connection_level": "direct?",
       "relationship type": "¿conocidos?",
-      "compartido": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Burty, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Edmond y Jules de Goncourt, Édouard Manet, Lambron y Claude Monet"
+      "shared": "interés por el arte japonés. Zacharie Astruc escribió en 1868 un censo de coleccionistas de arte japonés que incluía a Champfleury y Burty, junto con Stevens, Villot (Louvre), Favard, Legros, Chesneau, Solon, Félix Bracquemond, Henri Fantin-Latour, Edmond y Jules de Goncourt, Édouard Manet, Lambron y Claude Monet"
     },
     {
       "_edge_id": "Doré-Zola",
@@ -12308,7 +12305,7 @@
       "connection_level": "direct",
       "relationship type": "familiares: hermanos; colegas",
       "collaborations": "cofundadores de <i>El Artista</i> en 1835 junto con Eugenio Ochoa (su cuñado)",
-      "compartido": [
+      "shared": [
         "hacia 1835-1836 se alistaron como voluntarios en los <i>granaderos</i> de la Milicia Nacional de Madrid (6.º Batallón), junto a Santiago Masarnau, Vicente Masarnau, Pascual de Gayangos y Arce y Valentín Carderera.",
         "En 1837 viajaron juntos a París. Parten en agosto de 1837"
       ],
@@ -12635,7 +12632,7 @@
       "collaborations": [
         "Goupil & Cie., <i>Œuvres de Fortuny reproduites en photographie</i>, París, 1875 (after Fortuny's death)."
       ],
-      "obras compradas/vendidas": "Goupil adquirió <i>La vicaría</i> (1870) de Fortuny por 70.000 francos y lo revendió por 250.000 francos; no llegó a exponerlo por miedo a estropearlo.",
+      "artworks bought/sold": "Goupil adquirió <i>La vicaría</i> (1870) de Fortuny por 70.000 francos y lo revendió por 250.000 francos; no llegó a exponerlo por miedo a estropearlo.",
       "strength": 2
     },
     {
@@ -12993,7 +12990,7 @@
       "know each other since": "al menos desde el 13 de mayo de 1841, en París. Diario de Carderera: 'Por la mañana estuve a almorzar con Mr. Piot y con Mr. Teófilo Gautier' (Lanzarote Guiral 2016, p.12). Carderera ayudó a Gautier con un artículo de 1842 en <i>Le Cabinet de l'amateur</i> (LG 2016, p.550)",
       "mentions": "1859, 12 de noviembre, Carderera escribe en su diario: 'Entré a un librero. Compré el libro de t.Gautier intitulado <i>Constantinopla</i> por 17 sous' (LG 2016, p.430)",
       "they met": "París, 1859-XI-13: 'Fuime al quai Voltaire, redacción del Monitor (sic) [Le Moniteur universel] y pude entrar en el gabinete de Théophile Gautier, que estuvo amable. Vio la serie de toros, que le regalé y después mis entregas [...]' (Lanzarote Guiral 2016, p.431)",
-      "obras compradas/vendidas/regaladas": "el 13 de noviembre de 1859, Carderera mostró a Gautier la <i>Tauromaquia</i>  de Goya y luego se la regaló. Probablemente se trate de la colección <i>Tauromaquia</i> que se vendió en Sotheby's París, el 14 de diciembre de 2022 (Biblioteca de Jorge Ortiz Linares), lote 37, por 132 300 €. [Sotheby's](https://www.sothebys.com/en/buy/auction/2022/de-la-precieuse-bibliotheque-jorge-ortiz-linares/madrid-1816-33-eaux-fortes-envoi-de-valentin?locale=en). [Vídeo de YouTube](https://www.youtube.com/watch?v=6A2iC0fEZxs) de Jean-Baptiste de Proyart hablando sobre el ejemplar de la <i>Tauromaquia</i> (min 2:10)",
+      "artworks bought/sold/given": "el 13 de noviembre de 1859, Carderera mostró a Gautier la <i>Tauromaquia</i>  de Goya y luego se la regaló. Probablemente se trate de la colección <i>Tauromaquia</i> que se vendió en Sotheby's París, el 14 de diciembre de 2022 (Biblioteca de Jorge Ortiz Linares), lote 37, por 132 300 €. [Sotheby's](https://www.sothebys.com/en/buy/auction/2022/de-la-precieuse-bibliotheque-jorge-ortiz-linares/madrid-1816-33-eaux-fortes-envoi-de-valentin?locale=en). [Vídeo de YouTube](https://www.youtube.com/watch?v=6A2iC0fEZxs) de Jean-Baptiste de Proyart hablando sobre el ejemplar de la <i>Tauromaquia</i> (min 2:10)",
       "bibliography": "Fayos Pérez 2020; Lanzarote Guiral 2016"
     },
     {
@@ -13027,7 +13024,7 @@
         "Burty redactó el catálogo de su venta de 1864; adquirió varias obras de arte de su venta (incluidos dibujos basados en los <i>Caprichos</i> de Goya)",
         "Editó la correspondencia de Delacroix en 1878 y 1880"
       ],
-      "art collection": "el Metropolitan posee varios grabados de Delacroix de la colección Burty, como <i>Una novia judía en Tánger</i> (1833), <i>León de pie</i> (1833), <i>Interior de un hospital militar</i> (1828 o anterior), <i>El herido Goetz acogido por los gitanos</i> (1836-43), 'El joven Clifford encuentra el cadáver de su padre' de <i>L'Artiste</i> (1834), <i>El Natchez</i> (1823-24 y 1835), <i>Turco montando a caballo</i> (1824); también el dibujo <i>El triunfo del genio sobre la envidia</i> (c. 1849-51), 61,160,1",
+      "collection": "el Metropolitan posee varios grabados de Delacroix de la colección Burty, como <i>Una novia judía en Tánger</i> (1833), <i>León de pie</i> (1833), <i>Interior de un hospital militar</i> (1828 o anterior), <i>El herido Goetz acogido por los gitanos</i> (1836-43), 'El joven Clifford encuentra el cadáver de su padre' de <i>L'Artiste</i> (1834), <i>El Natchez</i> (1823-24 y 1835), <i>Turco montando a caballo</i> (1824); también el dibujo <i>El triunfo del genio sobre la envidia</i> (c. 1849-51), 61,160,1",
       "archives": "Documentos relativos a Eugène Delacroix procedentes posiblemente de Philippe Burty, [Archivos INHA 33/1/4 (1829-1877)](https://calames.abes.fr/Pub/inha.aspx#details?id=Calames-2016101416105892039)"
     },
     {
@@ -13049,7 +13046,7 @@
       "connection_level": "direct",
       "relationship type": "amigos; colegas",
       "collaborations": "Manet realizó <i>Fleur exotique</i> (1868), un grabado inspirado en Goya, para un soneto de Armand Renaud, publicado por Burty, [Metropolitan 64.649.1](https://www.metmuseum.org/art/collection/search/337433)]",
-      "art collection": "el Museo Metropolitano conserva varios grabados de Manet de la colección Burty, como <i>Cristo muerto con ángeles</i> (1866-67) [70.588](https://www.metmuseum.org/art/collection/search/844693), <i>La infanta Margarita, según Velázquez</i> (1861-62) [NMG 310/1924](https://www.metmuseum.org/art/collection/search/851751), <i>Charles Baudelaire, de frente, según Nadar, III</i> (1869) [NMG 313/1924](https://www.metmuseum.org/art/collection/search/857998), <i>Plainte Moresque (Lamento morisco)</i> (1866), <i>Monsieur Manet (El padre del artista) I</i> (1860), <i>Sombrero y guitarra, frontispicio para una edición de catorce grabados</i> (1862-63). Una parte importante de la colección de grabados de Manet de Burty fue adquirida por Edgar Degas (con la ayuda de Michel Manzi)",
+      "collection": "el Museo Metropolitano conserva varios grabados de Manet de la colección Burty, como <i>Cristo muerto con ángeles</i> (1866-67) [70.588](https://www.metmuseum.org/art/collection/search/844693), <i>La infanta Margarita, según Velázquez</i> (1861-62) [NMG 310/1924](https://www.metmuseum.org/art/collection/search/851751), <i>Charles Baudelaire, de frente, según Nadar, III</i> (1869) [NMG 313/1924](https://www.metmuseum.org/art/collection/search/857998), <i>Plainte Moresque (Lamento morisco)</i> (1866), <i>Monsieur Manet (El padre del artista) I</i> (1860), <i>Sombrero y guitarra, frontispicio para una edición de catorce grabados</i> (1862-63). Una parte importante de la colección de grabados de Manet de Burty fue adquirida por Edgar Degas (con la ayuda de Michel Manzi)",
       "interactions": "En 1880, Burty tenía al artista japonés Watanabe Seitei trabajando en su casa, donde fue observado por Degas y Manet",
       "mentions": "Burty escribió en la Gazette des Beaux-arts que el grabado de Manet Gitanos (1862) daba la impresión de 'buscar a Goya, al menos en su aspecto general' (1863) (Fayos Pérez 2024, p.188).",
       "bibliography": "Fayos Pérez 2024"
@@ -13083,12 +13080,12 @@
       "to": "Eugène Delacroix",
       "connection_level": "direct?",
       "relationship type": "Degas fue influenciado por Delacroix. Admiraba la obra de Delacroix en el Salón de 1859. También viajó a Tánger para seguir sus pasos.",
-      "copias": [
+      "copies": [
         "En 1860, Degas realizó bocetos basados en obras de Delacroix, expuestos en la Association des Artistes (26 Bv des Italiens).",
         "Degas realizó una copia de <i>Entrée des Croisés à Constantinople</i> (1840) (c. 1860, Kunsthaus Zürich) [Met](https://www.metmuseum.org/art/collection/search/844793), y <i>Bark of Dante</i> (c. 1859, Met 29.100.114) [Met](https://www.metmuseum.org/art/collection/search/436949)."
       ],
       "mentions": "Degas viaja a Tánger en 1889 siguiendo los pasos de Delacroix. Escribe: 'Delacroix pasó por aquí' (Reff 2020, carta 375, vol.1, p.476, vol.3, p.126).",
-      "art collection": "Degas tenía varias obras de Eugène Delacroix en su colección, incluidos algunos dibujos basados en Francisco de Goya (véase el nodo Degas).",
+      "collection": "Degas tenía varias obras de Eugène Delacroix en su colección, incluidos algunos dibujos basados en Francisco de Goya (véase el nodo Degas).",
       "bibliography": "Wolohojian y Dunn 2023; Reff 2020"
     },
     {
@@ -13119,7 +13116,7 @@
         "Manet por Degas: varios grabados y dibujos, hacia 1868-69, entre ellos <i>Édouard Manet, sentado, sosteniendo su sombrero</i> (hacia 1868) (y grabado de 1868); <i>Édouard Manet, retrato de busto</i> (hacia 1868, Met 49.127.7) [Met](https://www.metmuseum.org/art/collection/search/358782); <i>Édouard Manet en las carreras</i> (c. 1868-69). (Wolohojian y Dunn 2023, p.277)",
         "Degar por Manet: lo representa en un rincón de <i>Las carreras en el Bois de Boulogne</i> (1872)"
       ],
-      "enemistades": "entre otros conflictos, Degas pintó <i>Monsieur et Madame Édouard Manet</i> (1869) y a Manet no le gustó cómo había retratado a su esposa, por lo que recortó su rostro. Esto enfureció a Degas, quien se quejó a Ambroise Vollard al respecto y devolvió a Manet un cuadro suyo que tenía en su poder. Unos meses más tarde, 'hicieron las paces', según expresó la madre de Berthe Morisot (Wolohojian y Dunn 2023, p.279).",
+      "feuds": "entre otros conflictos, Degas pintó <i>Monsieur et Madame Édouard Manet</i> (1869) y a Manet no le gustó cómo había retratado a su esposa, por lo que recortó su rostro. Esto enfureció a Degas, quien se quejó a Ambroise Vollard al respecto y devolvió a Manet un cuadro suyo que tenía en su poder. Unos meses más tarde, 'hicieron las paces', según expresó la madre de Berthe Morisot (Wolohojian y Dunn 2023, p.279).",
       "correspondence": [
         "1868, 29 de julio, Manet a Degas: invita a Degas a acompañarle en un viaje a Inglaterra. También le pide que convenza a Henri Fantin-Latour para que se una a ellos. Envía saludos a Duranty, Fantin-Latour y Émile Zola. Degas no aceptó la invitación.",
         "1869, 27 de mayo: Manet escribe a Degas preguntándole por las reuniones de su padre"
@@ -13153,7 +13150,7 @@
         "1880: asisten al funeral de Alphonse Maureau"
       ],
       "exhibitions": "<i>Manet/Degas</i>, 2023, Metropolitan: [obras de arte](https://www.metmuseum.org/exhibitions/manet-degas/exhibition-objects)",
-      "art collection": "Degas adquirió tres obras de Édouard Manet en 1884, así como <i>Mujer con cigarrillo</i> (c. 1878-80) en 1896.",
+      "collection": "Degas adquirió tres obras de Édouard Manet en 1884, así como <i>Mujer con cigarrillo</i> (c. 1878-80) en 1896.",
       "bibliography": "Fayos Pérez 2024; Wolohojian y Dunn 2023; Reff 2020, <i>Las cartas de Edgar Degas</i>; Patry 2019, <i>Berthe Morisot</i>; Rodary 2014, <i>Correspondance du Siège de Paris</i>; Gordon y Forge 1988; Rouart 1959, <i>The Correspondence of Berthe Morisot</i>; Rivière 1921, <i>Renoir et ses amis</i>; A. Proust 1913, <i>Edouard Manet. Souvenirs</i>; Moore 1911, <i>Hail and Farewell!</i>; Halévy 1960, <i>Degas parle</i>.",
       "last_modified": "2025-08-19",
       "strength": 2
@@ -13193,7 +13190,7 @@
       "to": "Félix Bracquemond",
       "connection_level": "direct",
       "relationship type": "conocidos; colegas",
-      "copias": "Bracquemond realizó una impresión en 1872 basada en la obra de Delacroix <i>Les Natchez</i> (1823-24 y 1835, Metropolitan)",
+      "copies": "Bracquemond realizó una impresión en 1872 basada en la obra de Delacroix <i>Les Natchez</i> (1823-24 y 1835, Metropolitan)",
       "portraits": "Bracquemond aparece en Hommage à Delacroix (1864, Orsay), junto al retrato de Delacroix y representando al propio Henri Fantin-Latour, Édouard Manet, Louis Edmond Duranty, Champfleury, Charles Baudelaire, Louis Cordier, Alphonse Legros, James Whistler y Albert de Balleroy"
     },
     {
@@ -13410,7 +13407,7 @@
       "connection_level": "direct",
       "relationship type": "amigos",
       "they shared": "interés por el arte japonés",
-      "art collection": "Las colecciones de Burty incluían obras de Jacquemart"
+      "collection": "Las colecciones de Burty incluían obras de Jacquemart"
     },
     {
       "_edge_id": "Bracquemond-GOYA",
@@ -13418,7 +13415,7 @@
       "to": "Félix Bracquemond",
       "connection_level": "secondary",
       "relationship type": "influencia",
-      "copias": "Bracquemond realizó una litografía basada en Goya para ilustrar el primer artículo de Valentín Carderera en la Gazette des Beaux-arts en 1860: Don Quijote, basado en el dibujo F.54. Conocía el dibujo de Goya a través de Carderera (Fayos Pérez 2024, p.164, fig. II.41)",
+      "copies": "Bracquemond realizó una litografía basada en Goya para ilustrar el primer artículo de Valentín Carderera en la Gazette des Beaux-arts en 1860: Don Quijote, basado en el dibujo F.54. Conocía el dibujo de Goya a través de Carderera (Fayos Pérez 2024, p.164, fig. II.41)",
       "bibliography": "Fayos Pérez 2024; Lanzarote Guiral 2016"
     },
     {
@@ -13463,7 +13460,7 @@
       "relationship type": "conocidos",
       "know each other since": "al menos desde 1842",
       "mentions": "Brunet menciona a Carderera en su libro sobre Goya de 1865: su colección de grabados y dibujos de Goya y sus artículos en la Gazette des Beaux-arts (pp.8, 9, 13-15, 20-25, 27, 28, 30, 62, 63)",
-      "compartido": "correspondencia. 1863-XI-5 (archivo Carderera): menciona los <i>Caprichos</i>, la <i>Tauromaquia</i>, las <i>Scènes d'invasion</i> (Desastres de la guerra) y los <i>Sueños</i> o <i>Proverbios</i> (Disparates) de Goya (Fayos Pérez 2020, pp.1052-53, 1055)",
+      "shared": "correspondencia. 1863-XI-5 (archivo Carderera): menciona los <i>Caprichos</i>, la <i>Tauromaquia</i>, las <i>Scènes d'invasion</i> (Desastres de la guerra) y los <i>Sueños</i> o <i>Proverbios</i> (Disparates) de Goya (Fayos Pérez 2020, pp.1052-53, 1055)",
       "bibliography": "Fayos Pérez 2020; Brunet 1865",
       "strength": 3
     },
@@ -14422,7 +14419,7 @@
       "to": "Théophile Gautier",
       "connection_level": "direct",
       "relationship type": "amigos; colegas",
-      "compartido": "participación en la batalla de Hernani (1830); pertenencia al Cénacle de Víctor Hugo",
+      "shared": "participación en la batalla de Hernani (1830); pertenencia al Cénacle de Víctor Hugo",
       "collaborations": "Nanteuil ilustró la portada de Albertus (1832) y Les Jeunes-France (1833) de Gautier",
       "mentions": "Gautier recuerda a Nanteuil como 'une eau-forte ultra-excentrique' en su poema 'Albertus' (Gautier 1867); Gautier describió a Nanteuil como: 'On eût pu l'appeler le jeune homme moyen âge. […] il gardait le sexe indécis des êtres surnaturels composés de l'éphèbe et de la jeune fille. Il avait l'émotion et la pudeur faciles et rougissait aisément' (citado en Champfleury 1883)",
       "bibliography": "Champfleury, <i>Vignettes romantiques: histoire de la littérature et de l'art 1825-1840</i>, 1883; Gautier, 'Théophile Gautier par lui-même', <i>L'Illustration</i>, 9 de marzo de 1867"
@@ -14442,7 +14439,7 @@
       "to": "Victor Hugo",
       "connection_level": "direct",
       "relationship type": "amigos",
-      "compartido": "participación en la batalla de Hernani (1830); pertenencia al Cénacle de Victor Hugo; viajó con Hugo y su amante a Normandía en 1836",
+      "shared": "participación en la batalla de Hernani (1830); pertenencia al Cénacle de Victor Hugo; viajó con Hugo y su amante a Normandía en 1836",
       "collaborations": "Nanteuil ilustró cuatro portadas para las obras de Hugo en 1832"
     },
     {
@@ -14451,7 +14448,7 @@
       "to": "Célestin Nanteuil",
       "connection_level": "direct",
       "relationship type": "amigos",
-      "compartido": "perteneciente al Cénacle de Victor Hugo",
+      "shared": "perteneciente al Cénacle de Victor Hugo",
       "collaborations": "Nanteuil ilustró las portadas de Impresiones de viaje: de París a Cádiz (1846), Angèle y la primera edición de Teatro, de Dumas; Nanteuil contribuyó a la decoración del baile organizado por Dumas en 1833"
     },
     {
@@ -14941,7 +14938,7 @@
       "relationship type": "compañeros",
       "know each other since": "al menos desde 1826 (Cénacle)",
       "collaborations": "En 1828, Delacroix diseña el vestuario para Amy Robsart, una obra de Hugo basada en Kenilworth (1821), de Walter Scott. Se estrena el 13 de febrero de 1828 en el Odeón y es la primera obra de Hugo que se representa, pero se retira del cartel tras una sola noche (Hovasse 2001, p.325). [Wikipedia](https://fr.wikipedia.org/wiki/Amy_Robsart_(pièce_de_théâtre)",
-      "comparaciones": [
+      "comparisons": [
         "1826, 4 de noviembre, el crítico Dubois compara a Hugo con Delacroix en <i>Le Globe</i>: 'M. Victor Hugo es en poesía lo que M. Delacroix es en pintura: siempre hay una gran idea, un sentimiento profundo bajo esos trazos incorrectos y discordantes; y lo confieso, a mí me gusta esa vigorosa y áspera juventud; puedo criticar con sangre fría las obras, pero esas mismas obras me sacan de esa sangre fría mortal para el arte; y eso es precisamente un mérito hoy en día' (p. 186) (Hovasse 2001, p.325, nota 115). Veinte años más tarde, Baudelaire rechazaría violentamente esta comparación, 'resté dans le domaine banal des idées convenues' (Salón de 1846; Baudelaire-Pichois 1976, p.430-32)",
         "1836, 13 de abril, Théophile Gautier, 'Salón de 1836, Ariel': 'El Sr. Delacroix comprende perfectamente el alcance de su arte, pues es poeta al mismo tiempo que hombre de acción. Il ne fait retourner la peinture ni aux puérilités gothiques ni aux radoteries pseudo-grecques. Son style est moderne et répond à celui de Victor Hugo dans <i>Les Orientales</i> : c'est la même fougue et le même tempérament. Sardanapale se parece singularmente a Feu du ciel, y La masacre de Scio a La batalla de Navarino; las dos odas están pintadas como los dos lienzos'."
       ],
@@ -15183,7 +15180,7 @@
       "connection_level": "direct",
       "relationship type": "compañeros de trabajo",
       "know each other since": "al menos desde 1841",
-      "compartido": "cofundadores de la <i>Revue indépendante</i> junto con Pierre Leroux en 1841"
+      "shared": "cofundadores de la <i>Revue indépendante</i> junto con Pierre Leroux en 1841"
     },
     {
       "_edge_id": "Delacroix-Musset",
@@ -15214,7 +15211,7 @@
       "know each other since": "1855",
       "they met": "por primera vez en 1855, cuando Manet pide permiso a Delacroix para copiar su obra de 1822 <i>Barque de Dante</i> en el Musée du Luxembourg",
       "collaborations": "cuando la obra <i>Buveur d'absinthe</i> de Manet fue rechazada en el Salón de 1859, Delacroix lo defendió (Cachin y Wilson-Bareau 1983, p.506)",
-      "copias": "Manet copia La Barque de Dante de Delacroix hacia 1855 (actualmente en el Musée de Lyon)",
+      "copies": "Manet copia La Barque de Dante de Delacroix hacia 1855 (actualmente en el Musée de Lyon)",
       "curiosities": "Manet asiste al funeral de Delacroix junto a Charles Baudelaire en 1863.",
       "bibliography": "Wolohojian y Dunn 2023; Cachin y Wilson-Bareau 1983"
     },
@@ -15259,7 +15256,7 @@
       "to": "Édouard Manet",
       "connection_level": "secondary",
       "relationship type": "Manet era un gran admirador de Goya (así como de Velázquez)",
-      "influencia de Goya": "El 3 de mayo de 1808 en Madrid (Los fusilamientos) (1814) inspiró L'Exécution de Maximilien (1867) de Manet (Wilson-Bareau 1992)",
+      "influence of Goya": "El 3 de mayo de 1808 en Madrid (Los fusilamientos) (1814) inspiró L'Exécution de Maximilien (1867) de Manet (Wilson-Bareau 1992)",
       "mentions": "Según Ambroise Vollard, Renoir dijo sobre L'Exécution de Maximilien (1867) de Manet: 'C'est un pur Goya, et pourtant, Manet n'a jamais été plus lui-même!' (Vollard 1936, p.72; <i>Renoir</i> 1983, p.276).",
       "bibliography": "Wilson-Bareau 1992; Françoise Cachin, Charles S. Moffet y Juliet Wilson Bareau, Manet, 1832-1883, 1983.",
       "exhibitions": "2021-2022 Bremen, <i>Goya and Manet: Revolutionary Etchings</i>, [sitio web](https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/goya-manet); 2002-2003 Nueva York-París, <i>Manet/Velázquez</i>; 1983 París."
@@ -15651,7 +15648,7 @@
       "collaborations": "Boulanger ilustra <i>Les orientales</i> (1829): 'Les Fantômes', así como <i>Notre Dame de Paris</i>, c.1831 (<i>Claude Frollo y Esmeralda</i>, <i>Esmeralda y Madame de Gondelaurier</i>).",
       "mentions": "en el poema no.28 de Feuilles d'Automne (1830), en el que se menciona a Goya (<i>Buen viaje! -GOYA-</i>), Hugo escribió la dedicatoria 'À mes amis S.-B. et L.B', que probablemente sean Charles-Augustin Sainte-Beuve y Louis Boulanger",
       "link to Goya's work": "Hugo pudo haber descubierto los <i>Caprichos</i> a través de Boulanger hacia 1828-1829 (Fayos Pérez 2024, p.126)",
-      "compartían": "Boulanger formaba parte del <i>Cénacle</i> de Hugo",
+      "they shared": "Boulanger formaba parte del <i>Cénacle</i> de Hugo",
       "portraits": "Boulanger realizó al menos dos retratos de Hugo: uno en 1837, un dibujo (París, Bibliothèque polonaise), y otro en 1839, una pintura al óleo (París, Maison Victor Hugo). Boulanger también retrató a Léopoldine Hugo à l'âge de 4 ans (1827, Saint-Pierre-Port, Hauteville House), Madame Hugo (1837, Maison Victor Hugo) y Léopoldine Hugo à 13 ans (1837, Villequier, Musée Victor Hugo).",
       "curiosities": "Hugo solía llamar cariñosamente a Boulanger 'mon peintre' (mi pintor)",
       "bibliography": "Fayos Pérez 2024; Ilse Hempel Lipschutz, 'Victor Hugo, Louis Boulanger, Francisco de Goya: Amitiés, Affinités, Influences', <i>Nineteenth-Century French Studies</i>, vol.4, no.1/2, 1975, pp.8-23; Léon Séché, 'Victor Hugo et Louis Boulanger<', <i>Paris: La revue</i>, 1912",
@@ -15812,7 +15809,7 @@
       "to": "Alexandre Dumas père",
       "connection_level": "direct",
       "relationship type": "¿conocidos?",
-      "compartido": "círculo social del salón de Nodier en el Arsenal y el Cenáculo de Víctor Hugo"
+      "shared": "círculo social del salón de Nodier en el Arsenal y el Cenáculo de Víctor Hugo"
     },
     {
       "_edge_id": "Fontaney-Montgolfier",
@@ -16117,7 +16114,7 @@
       "to": "Marquis de Custine",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "La madre de Custine, Delphine, era una amiga íntima de Staël, quien le dedicaría su novela <i>Delphine</i> (1802).",
+      "shared": "La madre de Custine, Delphine, era una amiga íntima de Staël, quien le dedicaría su novela <i>Delphine</i> (1802).",
       "mentions": [
         "1830, 2 de mayo, carta de Custine a Rahel: 'Por cierto, detesto esa estúpida distinción [entre clásico y romántico]; soy ecléctico y partidario de la belleza dondequiera que la encuentre. Hay romanticismo en Racine y clasicismo en Shakespeare, y Mme de Staël ha embrutecido nuestro siglo, enseñándole a distinguir lo que no debe distinguirse' (Merzbach 1870, p.355)",
         "1843, 7 de marzo, carta de Custine a Varnhagen: 'Mme de Staël disait: tout comprendre, ce serait tout pardonner' (ibid., p.441)"
@@ -16140,7 +16137,7 @@
         "1843, 7 de marzo, carta de Custine a Varnhagen: 'Nuestros grandes espíritus están en camino hacia la locura: Balzac está loco por la riqueza que no tiene, Victor Hugo nos ofrece esta noche una trilogía que, según el orden del día comunicado a su ejército (que envejece, por cierto), supera todo lo que se ha hecho antes, durante y después de Homero. -- ¡Ya veremos! [...] A Hugo le falta el sentido dramático, es decir, el talento de la verdad sin lo noble' (Merzbach 1870, p.445). 'Victor Hugo es desde hace tiempo despreciado por esta nueva juventud en la que tanto había confiado. Y ahora ella le pasa por encima al ritmo de los trenes' (ibid., p.447).",
         "1843, 5 de abril, carta de Custine a Varnhagen: 'La decadencia del gusto comienza con la indiferencia hacia la verdad. [...] ¿Qué es, pues, el <i>Burgraviat</i>, inventado por Victor Hugo? ¡Qué traducción tan ignorante del alemán! Veis que pretendo la verdad más que el orden de las ideas, pues esta carta es toda un posdata' (ibid., p.452)."
       ],
-      "compartido": "Hugo asistía al salón de Custine [Wikipedia](https://nl.wikipedia.org/wiki/Astolphe_de_Custine)",
+      "shared": "Hugo asistía al salón de Custine [Wikipedia](https://nl.wikipedia.org/wiki/Astolphe_de_Custine)",
       "bibliography": "H. Merzbach (ed.), <i>Lettres du marquis A. de Custine à Varnhagen d'Ense et Rahel Varnhagen d'Ense</i>, 1870"
     },
     {
@@ -16158,7 +16155,7 @@
       "connection_level": "direct / secondary",
       "relationship type": "conocidos; ¿amigos?",
       "know each other since": "al menos desde 1811",
-      "compartido": "Mismo seminario en Madrid en 1811 (Colegio de Nobles)"
+      "shared": "Mismo seminario en Madrid en 1811 (Colegio de Nobles)"
     },
     {
       "_edge_id": "Musset-Nodier",
@@ -16330,7 +16327,7 @@
       "to": "Marquis de Custine",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Gautier asistía al salón de Custine [Wikipedia](https://nl.wikipedia.org/wiki/Astolphe_de_Custine)"
+      "shared": "Gautier asistía al salón de Custine [Wikipedia](https://nl.wikipedia.org/wiki/Astolphe_de_Custine)"
     },
     {
       "_edge_id": "Chopin-Custine",
@@ -16543,7 +16540,7 @@
       "to": "George Sand",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Sand asistía al salón de Custine",
+      "shared": "Sand asistía al salón de Custine",
       "mentions": [
         "1840, 20 de noviembre, carta de Custine a Varnhagen: 'Habrá leído la carta de Liszt en la Revue des deux Mondes. Algunas personas piensan que la réplica es de Mme Sand; no me extrañaría: hay que haber amado a un hombre para arreglarlo así. Elle prépare un nouveau roman: le sujet est l'amour d'une grande dame pour un ouvrier, et le but, le partage des bien. Antiguamente solo se creía en el amor cuando elevaba las almas, hoy solo se cree en él cuando degrada a las personas. Eso me repugna lo más sagrado que tenía' (Merzbach 1870, p.386).",
         "1840, 10 de diciembre, carta de Custine a Varnhagen: 'He leído la nueva obra de Mme Sand. ¡Por fin un libro escrito con esperanza! Fourrier, Leroux, Lamennais y St. Simon aportan las ideas, Mme Sand la redacción. La idea dominante es la igualdad: la tierra pertenece a todos y no pertenece a nadie [...]'.",
@@ -16607,7 +16604,7 @@
       "connection_level": "direct",
       "relationship type": "amigos",
       "they shared": "un rechazo común hacia Napoleón III",
-      "crítica": "Baudelaire elogió <i>Los miserables</i> (1862) en la prensa, pero en privado dijo que era 'repulsiva e ineficaz'. Incluso consideró escribir una sátira 'Anti-Los miserables'. 'J'en ferai moi un roman où je mettrai en scène un scélérat, assassin, voleur, incendiaire et corsaire, et qui finira par cette phrase : 'Et sous ces ombrages que j'ai plantés, entouré d'une famille qui me vénère, d'enfants qui me chérissent et d'une femme qui m'adore, je jouis en paix du fruit de mes crimes' (Troyat 1994, p.324; Leys 2001, p.49).",
+      "criticism": "Baudelaire elogió <i>Los miserables</i> (1862) en la prensa, pero en privado dijo que era 'repulsiva e ineficaz'. Incluso consideró escribir una sátira 'Anti-Los miserables'. 'J'en ferai moi un roman où je mettrai en scène un scélérat, assassin, voleur, incendiaire et corsaire, et qui finira par cette phrase : 'Et sous ces ombrages que j'ai plantés, entouré d'une famille qui me vénère, d'enfants qui me chérissent et d'une femme qui m'adore, je jouis en paix du fruit de mes crimes' (Troyat 1994, p.324; Leys 2001, p.49).",
       "correspondence": [
         "1857, 30 de agosto, carta de Hugo a Baudelaire: 'Vos Fleurs du Mal rayonnent et éblouissent comme des étoiles. Je crie bravo de toutes mes forces à votre vigoureux esprit. Permettez-moi de finir ces quelques lignes par une félicitation. Una de las pocas condecoraciones que el régimen actual puede otorgar, usted acaba de recibirla. Lo que él llama su justicia lo ha condenado en nombre de lo que él llama su moral; esa es una corona más' (Najjar 2011, p.102).",
         "1859, octubre, carta de Hugo a Baudelaire: no comparte su visión del arte por el arte, prefiriendo el 'arte por el progreso', pero reconoce que le da a la poesía una nueva fuerza; 'Dotáis al cielo del arte de no se sabe qué rayo macabro. Creáis un nuevo estremecimiento' (Hugo 1898, vol.2, p.226)."
@@ -16629,7 +16626,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos; ¿amigos?",
-      "compartido": "círculo social y artístico en los salones. Delphine estuvo presente en el estreno de <i>Le roi s'amuse</i> de Hugo en 1832",
+      "shared": "círculo social y artístico en los salones. Delphine estuvo presente en el estreno de <i>Le roi s'amuse</i> de Hugo en 1832",
       "interactions": "1841, 23 de marzo, Théophile Gautier cena en casa de Girardin en compañía de Alphonse de Lamartine, Victor Hugo, A. Karr y Mme d'Agoult",
       "bibliography": "Lacsote-Veysseyre ed., Correspondance générale, t.1, 1985"
     },
@@ -16660,7 +16657,7 @@
         "¿1841, 28 de junio?",
         "1842, 20 de enero, 18 de mayo?, agosto, noviembre?"
       ],
-      "compartido": "Gautier asistía con frecuencia al salón de Delphine de Girardin",
+      "shared": "Gautier asistía con frecuencia al salón de Delphine de Girardin",
       "mentions": "se la menciona en <i>Portraits et souvenirs littéraires</i> de Gautier, París, Michel Lévy Frères, 1875",
       "bibliography": "Lacsote-Veysseyre ed., Correspondance générale, t.1, 1985"
     },
@@ -16670,7 +16667,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Musset asistía con frecuencia al salón de Delphine de Girardin"
+      "shared": "Musset asistía con frecuencia al salón de Delphine de Girardin"
     },
     {
       "_edge_id": "D. Girardin-Dumas",
@@ -16678,7 +16675,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Dumas asistía con frecuencia al salón de Delphine de Girardin"
+      "shared": "Dumas asistía con frecuencia al salón de Delphine de Girardin"
     },
     {
       "_edge_id": "D. Girardin-Hamelin",
@@ -16686,7 +16683,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Hamelin asistía con frecuencia al salón de Delphine de Girardin"
+      "shared": "Hamelin asistía con frecuencia al salón de Delphine de Girardin"
     },
     {
       "_edge_id": "D. Girardin-G. Sand",
@@ -16694,7 +16691,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Sand asistía con frecuencia al salón de Delphine de Girardin"
+      "shared": "Sand asistía con frecuencia al salón de Delphine de Girardin"
     },
     {
       "_edge_id": "D. Girardin-Lamartine",
@@ -16703,7 +16700,7 @@
       "connection_level": "direct",
       "relationship type": "conocidos",
       "interactions": "1841, 23 de marzo, Théophile Gautier cena en casa de Girardin en compañía de Alphonse de Lamartine, Victor Hugo, A. Karr y Mme d'Agoult",
-      "compartido": "Lamartine asistía con frecuencia al salón de Delphine de Girardin",
+      "shared": "Lamartine asistía con frecuencia al salón de Delphine de Girardin",
       "mentions": "Lamartine, 'Madame de Girardin', en <i>Souvenirs et portraits</i>, t.1, París, 1871, pp.370-402",
       "bibliography": "Lacsote-Veysseyre ed., Correspondance générale, t.1, 1985"
     },
@@ -16713,7 +16710,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "amigos",
-      "compartido": "círculo social y artístico en los salones",
+      "shared": "círculo social y artístico en los salones",
       "correspondence": "al menos 12 cartas entre 1836 y 1840 (Pierrot y Yon, 2011)",
       "mentions": "Delphine de Girardin escribió <i>La Canne de M. de Balzac</i> en 1836, una novela satírica sobre la sociedad contemporánea",
       "bibliography": "Pierrot y Yon 2011"
@@ -16724,7 +16721,7 @@
       "to": "Delphine de Girardin",
       "connection_level": "direct",
       "relationship type": "conocidos; ¿amigos?",
-      "compartido": "círculo social y artístico en los salones"
+      "shared": "círculo social y artístico en los salones"
     },
     {
       "_edge_id": "D. Girardin-Récamier",
@@ -16746,7 +16743,7 @@
       "to": "Gustave Flaubert",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "crítica": "Flaubert dijo sobre <i>Los miserables</i> (1862) que no tenía 'ni verdad ni grandeza'"
+      "criticism": "Flaubert dijo sobre <i>Los miserables</i> (1862) que no tenía 'ni verdad ni grandeza'"
     },
     {
       "_edge_id": "Custine-Lamartine",
@@ -16773,7 +16770,7 @@
       "to": "Stendhal",
       "connection_level": "direct",
       "relationship type": "conocidos",
-      "compartido": "Stendhal asistía al salón de Custine",
+      "shared": "Stendhal asistía al salón de Custine",
       "websites": "[Wikipedia](https://nl.wikipedia.org/wiki/Astolphe_de_Custine)"
     },
     {
@@ -16963,8 +16960,8 @@
       "connection_level": "direct",
       "relationship type": "mecenazgo",
       "know each other since": "1785",
-      "encargos": "retratos individuales y familiares; dos series de pinturas, incluida una de escenas de brujería (<i>Composiciones de asuntos de Brujas</i>). Véase <i>El aquelarre</i> (1798, Museo Lázaro Galdiano) y <i>Vuelo de brujas</i> (c. 1798, Prado)",
-      "patronage": "fue una de las primeras personas en adquirir series de los <i>Caprichos</i> (las series de Osuna probablemente fueron anteriores a las letras)",
+      "commissions": "retratos individuales y familiares; dos series de pinturas, incluida una de escenas de brujería (<i>Composiciones de asuntos de Brujas</i>). Véase <i>El aquelarre</i> (1798, Museo Lázaro Galdiano) y <i>Vuelo de brujas</i> (c. 1798, Prado)",
+      "employment/patronage": "fue una de las primeras personas en adquirir series de los <i>Caprichos</i> (las series de Osuna probablemente fueron anteriores a las letras)",
       "portraits": "hacia 1785 (Fundación Bartolomé March, Palma de Mallorca); retrato familiar, 1788, Prado",
       "strength": 2
     },
@@ -17081,7 +17078,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato individual",
+      "commissions": "retrato individual",
       "know each other since": "al menos desde 1816",
       "portraits": "1816, Musée Bonnat-Helleu",
       "strength": 3
@@ -17092,7 +17089,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retratos individuales y familiares",
+      "commissions": "retratos individuales y familiares",
       "know each other since": "1785",
       "portraits": "1785, colección privada; 1788, retrato familiar, Prado; c.1798, Colección Frick, Nueva York",
       "strength": 2
@@ -17233,7 +17230,6 @@
     {
       "_edge_id": "Carlos IV-Floridablanca",
       "from": "Count of Floridablanca",
-      "destino": "Carlos IV",
       "connection_level": "direct",
       "relationship type": "empleador-empleado",
       "to": "Carlos IV"
@@ -17244,7 +17240,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1786",
       "portraits": "Carlos III en traje de corte, c.1780, Banco de España; Carlos III cazador, c.1786, Museo del Prado y Fundación BBVA",
       "strength": 2
@@ -17437,7 +17433,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1800",
       "portraits": "1800, Nueva York, Museo Metropolitano; 1800, <i>La familia de Carlos IV</i>; 1814, Museo de Arte Moderno y Contemporáneo de Santander y Cantabria; <i>Fernando VII con manto real</i>, 1814-15, [Prado P000735](https://www.museodelprado.es/coleccion/obra-de-arte/fernando-vii-con-manto-real/1b46165d-1ef7-4399-8282-7056bb901ad9); Fernando VII en un campamento militar, después de 1815, [Prado P000724](https://www.museodelprado.es/coleccion/obra-de-arte/fernando-vii-en-un-campamento/eb432c33-5391-4e84-b55f-14281c36d416?searchMeta=p000724)",
       "strength": 2
@@ -17456,7 +17452,7 @@
       "to": "Vicente López",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1814",
       "portraits": "c. 1814-15, Prado; 1828, Banco de España; 1831, Palacio de España, Roma",
       "strength": 2
@@ -17491,7 +17487,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1789",
       "portraits": "1789, Prado; 1800, <i>La familia de Carlos IV</i>, 1800, Prado",
       "exchanges": "en 1803, Goya entregó las planchas de los <i>Caprichos</i> y 240 juegos a Carlos IV (Real Calcografía) a cambio de una pensión de 12 000 reales para su hijo Javier (Harris 1964, vol.I, p.10). Véase la carta de Goya a Cayetano Soler del 7 de julio de 1803 (Canellas López 1981)",
@@ -17504,7 +17500,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1789",
       "portraits": "1789, Prado; 1799, retrato ecuestre, Prado; <i>La familia de Carlos IV</i>, 1800, Prado",
       "strength": 2
@@ -17515,7 +17511,7 @@
       "to": "Francisco de Goya",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "portraits",
+      "commissions": "portraits",
       "know each other since": "al menos desde 1795",
       "portraits": "1795, Madrid, [Palacio de Liria, Fundación Casa de Alba](https://www.palaciodeliria.com/galeria/dona-maria-del-pilar-teresa-cayetana-de-silva-alvarez-de-toledo-xiii-duquesa-de-alba); 1797, Nueva York, Hispanic Society of America [https://hispanicsociety.org/exhibition/current-exhibitions-works-on-loan/treasures-on-the-terrace_highlights-from-the-hispanic-society-museum-and-library/duchess-of-alba/]",
       "strength": 2
@@ -17544,7 +17540,7 @@
       "to": "José Álvarez de Toledo, Duke of Alba",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato",
+      "commissions": "retrato",
       "portraits": "1795 [Prado P002449](https://www.museodelprado.es/coleccion/obra-de-arte/jose-alvarez-de-toledo-xi-marques-de-villafranca/7ee3e5f0-69b9-40c8-8e08-2144766b2eaa); 1795 Instituto de Arte de Chicago",
       "strength": 3
     },
@@ -17577,7 +17573,7 @@
       "to": "María Antonia Gonzaga, Marchioness of Villafranca (widow)",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato",
+      "commissions": "retrato",
       "portraits": "1795 [Prado P002447](https://www.museodelprado.es/coleccion/obra-de-arte/maria-antonia-gonzaga-marquesa-viuda-de/5264367e-1c43-4a1e-a519-ce2182968ccb)",
       "strength": 3
     },
@@ -17587,7 +17583,7 @@
       "to": "María Tomasa Palafox, Marchioness of Villafranca",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato",
+      "commissions": "retrato",
       "portraits": "1804 [Prado P002448](https://www.museodelprado.es/coleccion/obra-de-arte/la-xii-marquesa-de-villafranca-pintando-a-su/1fff2174-3bfc-4d3e-b190-ff7cd09187d6)",
       "strength": 3
     },
@@ -17597,7 +17593,7 @@
       "to": "Eugenio Eulalio Palafox, VII Count of Montijo",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato",
+      "commissions": "retrato",
       "portraits": "c. 1804, Colección Frick",
       "strength": 3
     },
@@ -17885,7 +17881,7 @@
       "to": "Agustín Esteve",
       "connection_level": "direct",
       "relationship type": "mecenazgo",
-      "encargos": "retrato",
+      "commissions": "retrato",
       "know each other since": "al menos desde 1785",
       "portraits": "1785, Museo Lázaro Galdiano (Madrid)",
       "strength": 3
