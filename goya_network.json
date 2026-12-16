@@ -6779,6 +6779,30 @@
       "image": "https://www.goyanetwork.com/images/Demidov.jpg",
       "image source": "portrait by Gustave Ricard, 1859",
       "added": "2026-12-13"
+    },
+    {
+      "id": "Étienne-Gabriel Bocourt",
+      "label": "Bocourt",
+      "full name": "Étienne-Gabriel Bocourt",
+      "life dates": "1821-1913",
+      "sex": "male",
+      "nationality": "French",
+      "profession": "draughtsman, wood engraver, illustrator, painter",
+      "born in": "Paris (24 Aug 1821)",
+      "dies in": "Dammartin-sur-Tigeaux, Seine-et-Marne (4 Jul 1913)",
+      "siblings": "Marie-Firmin Bocourt (elder brother), naturalist and zoological illustrator",
+      "married to": "Eugénie-Cornélie Bichard (1850-1930), widow of the engraver Émile Thomas (d.1907)",
+      "masters": "Antoine Chazal? (unsourced in Wikipedia)",
+      "works for": "illustrated journals: <i>Le Magasin pittoresque</i>, <i>Gazette des Beaux-Arts</i>, <i>Musée des familles</i>, <i>Le Monde illustré</i>, <i>L'Art</i>",
+      "author of": ["Many wood engravings for illustrated journals and books, signed 'Bocourt', including: Cazenave, <i>Leçons sur les maladies de la peau</i> (1845); Rousseau, <i>Émile : fragments</i> (c.1850); Henri Martin, <i>Le vieux et le nouveau Paris</i> (1854); <i>Œuvres complètes de lord Byron</i> (1856); Mangin, <i>Les Savants illustres de la France</i> (1857); <i>Le Livre rouge. Histoire de l'échafaud en France</i> (1863); Girardin, <i>Les Deux Sœurs</i> (1865); Turgan, <i>Les Grandes usines</i>, vol. X (1874).", "1867 illustrations for Charles Yriarte's <i>Goya, sa vie, son œuvre</i> (with Tabar and Yriarte).", "1869 illustrations for <i>Histoire des peintres de toutes les écoles. École espagnole</i> (Charles Blanc, Thoré, Paul Mantz, Louis Viardot and Paul Lefort).", "1874 portrait of Henri Regnault, drawing after a photograph (<i>Le Magasin pittoresque</i>).", "1882 portraits of Corot, Courbet and Millet for <i>L'Art</i>, with Alfred Salmon (MAH Genève)."],
+      "copies after Goya": ["1867 illustrations after Goya's works for Charles Yriarte's monograph <i>Goya, sa vie, son œuvre</i> (with Tabar and Yriarte), including the <i>Maja</i>, <i>The devil's lamp</i> and <i>Saturn</i>.", "1877 drawing after Goya's Black Painting of Leocadia Zorrilla, printed by Sotain, in Charles Yriarte's article 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3) (Fayos-Pérez 2024, p.374)."],
+      "exhibitions": "Salon, 1878-1890: first a watercolour, then paintings and engravings (Musée d'Orsay Salon database, no.48418)",
+      "lives in": "Paris; Dammartin-sur-Tigeaux (lieu-dit La Fontaine, censuses of 1906 and 1911)",
+      "portrayed by": "Étienne Carjat, photograph (Musée d'Orsay, notice 024908)",
+      "museum collections": "Musée d'Art et d'Histoire, Geneva (portraits of Corot, Courbet and Millet for <i>L'Art</i>, 1882; <i>Ours noirs</i>, 1848)",
+      "bibliography": "Fayos-Pérez 2024, Appendix II",
+      "websites": "[Wikipedia (in French)](https://fr.wikipedia.org/wiki/%C3%89tienne-Gabriel_Bocourt); [MAH Genève](https://www.mahmah.ch/collection/artistes/bocourt-etienne-gabriel); [Google Arts & Culture](https://artsandculture.google.com/entity/%C3%89tienne-gabriel-bocourt/g12vzpr1vw); [BnF](https://catalogue.bnf.fr/ark:/12148/cb147924549); [BNE](https://datos.bne.es/persona/XX1509743.html); [Getty ULAN](http://vocab.getty.edu/page/ulan/500050061); [Wikidata](https://www.wikidata.org/wiki/Q15407082)",
+      "added": "2026-12-16"
     }
   ],
   "edges": [
@@ -18354,6 +18378,83 @@
       "connection_level": "secondary",
       "relationship type": "mention",
       "mentions": "1877 in <i>Francisco Goya. Étude biographique et critique</i> (pp.133-34), Lefort compares Delacroix's <i>Faust</i> with Francisco de Goya's <i>Bulls of Bordeaux</i>.",
+      "bibliography": "Fayos-Pérez 2024, p.374"
+    },
+    {
+      "_edge_id": "Bocourt-Yriarte",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Charles Yriarte",
+      "connection_level": "direct?",
+      "relationship type": "collaborators (illustrator-author)",
+      "collaborations": ["1867 Bocourt illustrated, with Tabar and Yriarte himself, Yriarte's monograph <i>Goya, sa vie, son œuvre</i>.", "1877 Bocourt drew Goya's Black Painting of Leocadia Zorrilla for Yriarte's article 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3)."],
+      "they shared": "both worked for <i>Le Monde illustré</i> and <i>L'Art</i>",
+      "bibliography": "Fayos-Pérez 2024, p.374"
+    },
+    {
+      "_edge_id": "Blanc-Bocourt",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Charles Blanc",
+      "connection_level": "direct?",
+      "relationship type": "collaborators (illustrator-author/editor)",
+      "collaborations": "Bocourt illustrated the volume <i>Histoire des peintres de toutes les écoles. Tome 2. École espagnole</i> (1869), part of Charles Blanc's <i>Histoire des peintres de toutes les écoles</i>.",
+      "they shared": "Bocourt engraved for the <i>Gazette des Beaux-Arts</i>, founded by Charles Blanc in 1859"
+    },
+    {
+      "_edge_id": "Bocourt-Lefort",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Paul Lefort",
+      "connection_level": "secondary",
+      "relationship type": "collaborators (illustrator-author)",
+      "collaborations": "Bocourt illustrated <i>Histoire des peintres de toutes les écoles. Tome 2. École espagnole</i> (1869), co-written by Charles Blanc, Thoré, Paul Mantz, Louis Viardot and Paul Lefort."
+    },
+    {
+      "_edge_id": "Bocourt-Thoré",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Théophile Thoré",
+      "connection_level": "secondary",
+      "relationship type": "collaborators (illustrator-author)",
+      "collaborations": "Bocourt illustrated <i>Histoire des peintres de toutes les écoles. Tome 2. École espagnole</i> (1869), co-written by Charles Blanc, Thoré, Paul Mantz, Louis Viardot and Paul Lefort."
+    },
+    {
+      "_edge_id": "Bocourt-Mantz",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Paul Mantz",
+      "connection_level": "secondary",
+      "relationship type": "collaborators (illustrator-author)",
+      "collaborations": "Bocourt illustrated <i>Histoire des peintres de toutes les écoles. Tome 2. École espagnole</i> (1869), co-written by Charles Blanc, Thoré, Paul Mantz, Louis Viardot and Paul Lefort."
+    },
+    {
+      "_edge_id": "Bocourt-L. Viardot",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Louis Viardot",
+      "connection_level": "secondary",
+      "relationship type": "collaborators (illustrator-author)",
+      "collaborations": "Bocourt illustrated <i>Histoire des peintres de toutes les écoles. Tome 2. École espagnole</i> (1869), co-written by Charles Blanc, Thoré, Paul Mantz, Louis Viardot and Paul Lefort."
+    },
+    {
+      "_edge_id": "Bocourt-Regnault",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Henri Regnault",
+      "connection_level": "secondary",
+      "relationship type": "portraitist-sitter",
+      "portraits": "1874 Bocourt drew a posthumous portrait of Regnault after a photograph, published in <i>Le Magasin pittoresque</i>."
+    },
+    {
+      "_edge_id": "GOYA-Bocourt",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Francisco de Goya",
+      "connection_level": "secondary",
+      "relationship type": "copies after Goya",
+      "link to Goya's work": ["1867 Bocourt made illustrations after Goya's works for Charles Yriarte's monograph <i>Goya, sa vie, son œuvre</i> (with Tabar and Yriarte).", "1877 Bocourt drew Goya's Black Painting of Leocadia Zorrilla for Yriarte's article 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3), printed by Sotain."],
+      "bibliography": "Fayos-Pérez 2024, p.374"
+    },
+    {
+      "_edge_id": "Bocourt-Leocadia",
+      "from": "Étienne-Gabriel Bocourt",
+      "to": "Leocadia Zorrilla y Galarza",
+      "connection_level": "secondary",
+      "relationship type": "portraitist-sitter (indirect, after Goya)",
+      "portraits": "1877 Bocourt drew Goya's Black Painting of Leocadia for Charles Yriarte's article 'Goya aquafortiste' (<i>L'Art</i>, IX, p.3), printed by Sotain.",
       "bibliography": "Fayos-Pérez 2024, p.374"
     }
   ]
