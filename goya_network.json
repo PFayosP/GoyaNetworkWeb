@@ -207,7 +207,7 @@
       "masters": "Johann Joachim Winckelmann (from 1755); Ismael Mengs; Marco Benefial (Rome)",
       "member of": "Academia de San Lucas, Rome (1752)",
       "students": "Mariano Salvador Maella",
-      "in Rome": "1741-1744, 1746-1749",
+      "in Italy": "Rome: 1741-1744, 1746-1749",
       "in Madrid": "1761-1769, 1774-1777",
       "works for": "Carlos III of Spain; Augustus III of Poland",
       "works as": "Primer Pintor de Cámara (Carlos III): Palacio Real and Palacio de Aranjuez",
@@ -238,7 +238,7 @@
       "nationality": "Spanish",
       "parents": "father: Mariano Maella",
       "profession": "painter",
-      "in Rome": "1757-1765. He makes copies after Italian painters, e.g. <i>Salomé</i>, after Guido Reni, 1761 (RABASF)",
+      "in Italy": "Rome: 1757-1765. He makes copies after Italian painters, e.g. <i>Salomé</i>, after Guido Reni, 1761 (RABASF)",
       "studies in": "RABASF",
       "political views": "considered as <i>afrancesado</i>",
       "masters": "Felipe de Castro; Anton Raphael Mengs",
@@ -388,7 +388,7 @@
       "born in": "Huesca",
       "dies in": "Madrid",
       "nationality": "Spanish",
-      "in Rome": "1822-1831, funded by the Duke of Villahermosa",
+      "in Italy": "Rome: 1822-1831, funded by the Duke of Villahermosa",
       "address": "13 rue des Beaux-arts (Paris, c.1860)",
       "in Paris": [
         "1st trip: 1841-1843 April-July 1841, November 1841-September 1843",
@@ -499,7 +499,7 @@
         "July 1833 (with Adrien Dauzats): introduced to José de Madrazo by Pharamond Blanchard, portrayed by Federico de Madrazo.",
         "1835-36 commissioned by Louis-Philippe to acquire paintings for Galerie espagnole (assisted by Dauzats and Blanchard, and benefited by active help and advice from José de Madrazo, Federico de Madrazo and Valentín Carderera [Lanzarote Guiral 2016 p.574]): 1836 Feb-Aug (8 paintings attributed to Goya from Javier Goya)."
       ],
-      "worked for": "Charles X; Louis Philippe I: acquiring Spanish paintings for the Galerie espagnole (1838-48)",
+      "works for": "Charles X; Louis Philippe I: acquiring Spanish paintings for the Galerie espagnole (1838-48)",
       "works as": [
         "Administrateur général de la Comédie-Française (1825-30, 1831-38): he stages Alexandre Dumas père's <i>Henri III et sa cour</i>, and Victor Hugo's <i>Hernani</i> and <i>Marion Delorme</i>.",
         "Commissaire du roi (Charles X) auprès du Pacha d'Égypte (1830): commissioned with gathering Egyptian antiquities for the Louvre (with a credit of 100.000 fr.). He brings the Luxor obelisk to Paris (Place de la Concorde since 1836).",
@@ -544,7 +544,7 @@
       "nationality": "French",
       "studies in": "École nationale supérieure d'Arts et Métiers (Angers 1819); Bordeaux École de Dessin",
       "masters": "Pierre Lacour or Pierre Lacour fils (see Tinterow 2003, p.75); Michel-Julien Gué (from c.1825); he studies decorative painting with his father at the Grand-Théâtre de Bordeaux",
-      "works in": [
+      "works for": [
         "Theatre decoration: 1821-23 Grand-Théâtre of Bordeaux under Olliver; Paris, Théâtre des Italiens with Pharamond Blanchard, Mathis and Desroches (Burty 1869, catalogue of Dauzats sale, p.IV)."
       ],
       "mentions": "Philippe Burty says about Dauzats: 'Personne, après Eugène Delacroix, n'a saisi plus juste la rêverie farouche ou l'indifférence fataliste du Mahométan. On retrouve au même degré ces qualités d'observation intelligente dans les études de personnages faites, plus tard, en Portugal et en Espagne. La série des curés et des sacristains madrilènes [...] C'est le dernier chapitre de l'histoire monacale de l'Espagne' (1869, p.VII).",
@@ -625,7 +625,7 @@
         "bne": "https://datos.bne.es/persona/XX831303.html",
         "rah": "https://historia-hispanica.rah.es/biografias/6977-pedro-enrique-leon-pharamond-blanchard"
       },
-      "awards/decorations": "3rd class medal at the Salon of 1836",
+      "decorations/awards": "3rd class medal at the Salon of 1836",
       "author of": [
         "Painting: <i>Los contrabandistas</i>, 1829, Museo del Romanticismo, Madrid; <i>Course de taureaux dans un bourg d'Espagne</i> (Salon de 1834); <i>Célébration du mariage du Duc de Montpensier sur la Plaza Mayor de Madrid</i>, 1846, Palacio de Orléans, Villamanrique de la Condesa; <i>San Isidro Labrador patrón de Madrid</i> (1852).",
         "Drawing: <i>Salve Regina des prisonniers, dans une prison de Madrid</i>, 1834, watercolour, Museo de Nantes.",
@@ -674,8 +674,7 @@
         "<i>Horas de invierno</i> (1836-37): volume of short stories by famous European writers such as Hoffmann.",
         "In Paris: <i>Colección de los mejores autores españoles</i>; <i>Catálogo razonado de los manuscrito españoles existentes en la Biblioteca Real de París</i> (1844); <i>Revista Encilopédica de la Civilización Europea</i> (1843), with Patricio de la Escosura."
       ],
-      "works in": "<i>Gaceta de Madrid</i> (1835)",
-      "works for": "Baudry & Rosa, Paris 1837: volumes of Spanish literature and translations; <i>Colección de los mejores autores españoles</i>; <i>Catálogo razonado de los manuscrito españoles existentes en la Biblioteca Real de París</i> (Paris, 1844)",
+      "works for": "Baudry & Rosa, Paris 1837: volumes of Spanish literature and translations; <i>Colección de los mejores autores españoles</i>; <i>Catálogo razonado de los manuscrito españoles existentes en la Biblioteca Real de París</i> (Paris, 1844); <i>Gaceta de Madrid</i> (1835)",
       "works as": "editor; librarian (bibliotecario segundo de la Biblioteca Nacional); politician (jefe político de Huesca; diputado); Administrator of the Imprenta Nacional; Director General de Instrucción Pública",
       "bibliography": "Raquel Sánchez, 'Busto de Eugenio Ochoa por Ponciano Ponzano (Pieza del trimestre julio-septiembre 2018)', Ministerio de Cultura; García Jáñez, 'El fantasma del suicidio en el relato <i>Stephen</i> de Euge   nio Ochoa y en las litografías de Federico Madrazo', in <i>Nuevos caminos del hispanismo</i>, 2010; Romero Tobar 1997; Ochoa 1861",
       "member of": "Real Academia Española: honorary member, then miembro titular in 1847 (for the letter 'H')",
@@ -954,7 +953,7 @@
       "profession": "photographer (from 1854), caricaturist (from c.1838), writer, aeronaut, secret agent",
       "address": "workshop in 113, rue Saint-Lazare (c.1854); 35 boulevard des Capucines (1860) (where takes place the first Impressionist Exhibition in 1874)",
       "studies in": "Lycée Condorcet (formerly collège Bourbon). Starts to study Medicine in Lyon but stops to take care of his family after his father's death",
-      "works in": "<i>Le Charivari</i> (from 1848); <i>La Revue comique à l'usage des gens sérieux</i> (founded by Hetzel); <i>Journal pour rire</i>; <i>Petit journal pour rire</i> (chief editor); <i>Le Journal illustré</i>.",
+      "works for": "<i>Le Charivari</i> (from 1848); <i>La Revue comique à l'usage des gens sérieux</i> (founded by Hetzel); <i>Journal pour rire</i>; <i>Petit journal pour rire</i> (chief editor); <i>Le Journal illustré</i>.",
       "military activity": "1848 The légion polonaise (French army in Poland) with his brother",
       "exhibitions": [
         "1850-51 <i>Musée des gloires contemporaines</i>: <300 figures of his time, with >1,000 drawings. Later printed as [<i>Panthéon Nadar</i>](https://www.metmuseum.org/art/collection/search/366762) (4 lithographic plates 1854)",
@@ -1533,7 +1532,7 @@
       "children": "Carlota Luisa de Godoy y Borbón",
       "married to": "Manuel Godoy",
       "in Paris": "she went into exile in 1824, alongside her sister María Luisa and her sister's husband, the Duke of San Fernando de Quiroga. This was due to her links with Constitutionalists and her liberal ideas. She confided her financial affairs to Vicente López Arnao. She was surveyed by the French Police, who knew she had paintings by Velázquez and Murillo (Gerard Powell, 2014, p.306, ANP,F/7 12026)",
-      "lovers": "Coronal Mateos?",
+      "partners/lovers": "Coronal Mateos?",
       "art collection": "her impressive collection included Velázquez's <i>Cristo de San Plácido</i>, now at the Prado",
       "sales": "she tried to sell her collection in July 1824, then in 1826",
       "aristocratic titles": "XV Countess of Chinchón; I Marchioness of Boadilla del Monte (1799). Grandee of Spain (Grande de España) (1823)",
@@ -1605,7 +1604,7 @@
         "From 1775 to 1778, he is banned by Carlos III (accused of acting as Luis de Borbón's pimp), and exiled to Puerto Rico",
         "He has been called 'the Spanish Watteau'."
       ],
-      "worked for": "Luis de Borbón (from 1774)",
+      "works for": "Luis de Borbón (from 1774)",
       "works as": "vice-secretary of the RABASF (1792)",
       "author of": "<i>La tienda de Geniani</i> (1772, Lázaro Galdiano); <i>La Puerta del Sol en Madrid</iZ (1773, Museo Nacional de Cuba); <i>Carlos III comiendo ante su corte</i> (c.1775, Prado); <i>Autorretrato en el estudio</i> (1777, Prado); <i>Joven dormida en una hamaca</i> (1780-81, Prado); <i>La Circunspección de Diógenes</i> (1780, RABASF); <i>Una celestina y dos amantes</i>, watercolor (1784, Prado); <i>El rezo del rosario</i> (c.1784-95, Palacio Real Madrid); <i>Jura de Fernando VII como príncipe de Asturias</i> (1791, Prado)",
       "exhibitions": "2022, <i>Paret</i>, Prado (Gudrun Maurer); 2021, Museo de Bellas Artes de Bilbao; 2018, Paret's prints and drawings, BNE.",
@@ -1625,7 +1624,7 @@
       "born in": "Fort-Dauphin, Haiti",
       "dies in": "Bordeaux",
       "profession": "lithographic printer; writer; calligrapher (<i>maître-écrivain</i>)",
-      "in Bordeaux": "active 1815-1858. He coincides with Francisco de Goya",
+      "in France": "Bordeaux: active 1815-1858. He coincides with Francisco de Goya",
       "studies in": "École royale de Sorèze",
       "military activity": "enlists in the army of the French Republic in 1791",
       "works as": "editor and lithographer for Gustave de Galard, Eugène Devéria, Pierre Lacour, Francisco de Goya",
@@ -1843,7 +1842,7 @@
       "married to": "Adélaïde Lemonier-Delafosse (portrayed by Boulanger in 1858, Louvre)",
       "studies in": "Académie des Beaux-Arts, Paris (at 15 years old)",
       "masters": "Guillaume Guillon-Lethière (al igual que Eugène Devéria)",
-      "awards/decorations": "he participates once at the Prix de Rome in 1824",
+      "decorations/awards": "he participates once at the Prix de Rome in 1824",
       "author of": [
         "Lithography: illustrations for Victor Hugo's <i>Odes et ballades</i> (1828) and <i>Les Orientales</i>, 1829 (partly inspired by Francisco de Goya's <i>Caprichos</i>); <i>Mort du cheval de Mazeppa</i>, 1839.",
         "Painting: <i>Le Supplice de Mazeppa</i>, inspired by Lord Byron (Salon 1827, Rouen); <i>La Mort de Bailly</i>, <i>La Chasse infernale</i>, <i>La folie du Roi Lear</i> ou encore <i>La Mort de Messaline</i>; <i>Festin à la mode vénitienne</i>, Décoration de la salle à manger de l'hôtel Mahler (Faubourg Saint-Honoré), 1846-1851; <i>La Ronde du Sabbat</i>, 1861."
@@ -2412,7 +2411,7 @@
       "author of": "<i>Obras literarias</i> (1827): published in Paris during his exile; <i>Abén Humeya</i> (1830): played at Porte Saint-Martin, Paris; <i>La Conjuración de Venecia</i> (1834): seen as a pioneer of the Romantic drama in Spain (Chisholm 1911); <i>Espíritu del siglo</i> (1835): summary of all the commonplaces concerning the philosophy of history; <i>Doña Isabel de Solís</i> (1837-46): imitation of Walter Scott's historical novels (Chisholm 1911).",
       "influenced by": "Leandro Fernández de Moratín; Juan Meléndez Valdés",
       "studies in": "Universidad de Granada: Moral Philosophy (1808)",
-      "participated in": "Cortes de Cádiz (1812)",
+      "participates in": "Cortes de Cádiz (1812)",
       "military activity": "Peninsular War (with the liberal revolutionaries)",
       "political views": "liberal (imprisoned with the return of Fernando VII). Member of the Partido Moderado (centrist within liberals). Then joined Conservative Party.",
       "member of": "Real Academia de Ciencias Morales y Políticas; Real Academia Española; Real Academia de la Historia",
@@ -2474,7 +2473,7 @@
       "siblings": "Alfred and Charles",
       "profession": "painter, engraver, lithographer (litógrafo), illustrator",
       "mentions": "Théophile Gautier: 'Tony Johannot est sans contredit le roi de l'illustration [...]. Ses dessins figurent dans ces volumes admirables, et nul ne les trouve déplacés. - À côté de ces pages sublimes, de ces vers harmonieux, ils sont un ornement et non une tache ; ce que tant de génies divers ont rêvé, il a pu le rendre et le transporter dans son art'.",
-      "works in": "<i>La Silhouette</i> (1829-31), <i>Revue des deux Mondes</i>, <i>L'Artiste</i>, <i>L'Illustration</i>, <i>Le Magasin pittoresque</i>",
+      "works for": "<i>La Silhouette</i> (1829-31), <i>Revue des deux Mondes</i>, <i>L'Artiste</i>, <i>L'Illustration</i>, <i>Le Magasin pittoresque</i>",
       "exhibitions": "Paris Salon: from 1831",
       "author of": [
         "Journal illustration: one example is <i>Le rêve</i>, published in <i>La Silhouette</i> (1830, vol.1, 5e livraison, after p.32), inspired by Füssli's <i>Nightmare</i> (1791) (Fayos-Pérez 2024, p.134).",
@@ -2646,7 +2645,7 @@
       "correspondence": "forthcoming edition of the <i>correspondance générale</i> (Pierre-Jacques Lamblin, Delphine Mantienne, Élodie Saliceto, Jean Vilbas, dir. Christine Planté); Pierre-Jacques Lamblin & Christine Planté, 'Les réseaux épistolaires de Marceline Desbordes-Valmore', <i>Le Magasin du XIXe siècle</i>, no.10, 2020; <i>Lettres inédites, 1812-1857 recueillies et annotées par son fils Hippolyte Valmore, Préface de Boyer d'Agen</i>, 1912; <i>La Jeunesse de Mme Desbordes-Valmore par Arthur Pougin</i>, 1898; <i>Madame Desbordes-Valmore à Lyon par Auguste Bleton</i>, 1896; Charles-Augustin Sainte-Beuve, <i>Madame Desbordes-Valmore : sa vie et sa correspondance</i> (1870)",
       "curiosities": "she was admired by Charles Baudelaire, Stéphane Mallarmé, Honoré de Balzac, Rilke, Aragon, Yves Bonnefoy and Verlaine. The latter quoted some of her poems (like <i>Une lettre de femme</i>) in <i>Les poètes maudits</i>",
       "member of": "Académie des sciences, belles-lettres et arts de Lyon (1835)",
-      "works in": "théâtre de l'Odéon; Opéra-Comique; théâtre de la Monnaie (Brussels), where she plays Rosina in Le Barbier de Séville (1815)",
+      "works for": "théâtre de l'Odéon; Opéra-Comique; théâtre de la Monnaie (Brussels), where she plays Rosina in Le Barbier de Séville (1815)",
       "decorations/awards": "Prix Lambert (1859)",
       "lives in": "Douai; Guadeloupe; Paris; Lyon (1821-23, 27-32, 34-37); Bordeaux (1823-27)",
       "portrayed by": "Constant Joseph Desbordes, Douai, Musée de la Chartreuse, c.1811 (oil painting); Baugé, 1833 (lithograph); Nadar, 1854 (photograph)",
@@ -2782,7 +2781,7 @@
       "married to": "Casimir Dudevant (1822-35)",
       "profession": "writer, novelist, journalist, salonnière, art critic, playwright, librettist, composer, musician",
       "literary salon or tertulia": "in Nohant",
-      "works in": "<i>Revue des Deux Mondes</i>, <i>La Revue indépendante</i>, <i>Revue de Paris</i>, <i>Le Figaro</i>, <i>La Mode</i>, <i>Le Temps</i>",
+      "works for": "<i>Revue des Deux Mondes</i>, <i>La Revue indépendante</i>, <i>Revue de Paris</i>, <i>Le Figaro</i>, <i>La Mode</i>, <i>Le Temps</i>",
       "in Spain": "1808-1809 her family lived in Spain at the palace of Manuel Godoy when this one was exiled in Paris",
       "knows Goya's works": "by 1834",
       "mentions of Goya": "Journal intime, 25 Nov 1834 (jealousy over Goya's women regarding Alfred de Musset)",
@@ -3056,7 +3055,7 @@
         "1876",
         "1885, 22 rare proofs of <i>Caprichos</i> with handwritten inscriptions, acquired by BnF (Fayos-Pérez 2024, p.55); 1890 (posthumous)."
       ],
-      "mentions of the Prado commentaries": "On his catalogue raisonné 1842 (Capricho 50): Valentín Carderera's diary (2 August 1861) shows he lent them to Piot, but he must have known them by 1842, having copied them in Madrid, or during one of Federico de Madrazo's trips to Paris?",
+      "mentions the Prado commentaries": "On his catalogue raisonné 1842 (Capricho 50): Valentín Carderera's diary (2 August 1861) shows he lent them to Piot, but he must have known them by 1842, having copied them in Madrid, or during one of Federico de Madrazo's trips to Paris?",
       "founder of": "<i>Le Cabinet de l'Amateur</i>, illustrated by artists such as Eugène Delacroix, Ernest Meissonnier, Théodore Chassériau, Louis Trimolet, Wattier.",
       "member of": "Société de l'histoire de France (1843); Société de l'histoire de Paris et de l'Île-de-France (1874-1881); Société nationale des antiquaires de France (1843); l'Institut archéologique de Rome (1865); membre-correspondant at RABASF (1873)",
       "address": "1835-36 Impasse du Doyenné (sharing an apartment with Théophile Gautier); 20, rue Saint-Fiacre; 64, rue de Courcelles (after 1860)",
@@ -3458,8 +3457,7 @@
       "profession": "lithographer (litógrafo), draughtsman, painter",
       "masters": "Adolphe Roehn",
       "participates in": "the journal <i>El Artista</i>, founded by Federico de Madrazo and Eugenio Ochoa en 1835, with lithographs such as 'Puerta del Sol en Toledo' (vol.1, after p.64) and 'Insula Barataria' (vol.1, after p.90).",
-      "works for": "José de Madrazo (1829-1836)",
-      "works in": "Real Establecimiento Litográfico, created by José de Madrazo, producing landscapes and 'views'. He worked translating into the lithographic stone most of the prints in <i>Colección de vistas de sitios reales</i> and the paintings in <i>Colección litográfica de los cuadros del rey de España</i> (BMP 18.148-18.450) (Vega 1992, pp.11-12).",
+      "works for": "José de Madrazo (1829-1836); Real Establecimiento Litográfico, created by José de Madrazo, producing landscapes and 'views'. He worked translating into the lithographic stone most of the prints in <i>Colección de vistas de sitios reales</i> and the paintings in <i>Colección litográfica de los cuadros del rey de España</i> (BMP 18.148-18.450) (Vega 1992, pp.11-12).",
       "lives in": "Madrid (1829-1836); Paris (from 1836)",
       "in Madrid": "1829-1836 Real Establacimiento Litográfico (working for José de Madrazo)",
       "exhibitions": "Salon 1836, 1838, 1840, 1846, 1847 (landscapes)",
@@ -3664,7 +3662,7 @@
         "PRINTS:",
         "ILLUSTRATIONS: <i>Lola de Valence</i> (1862 painting and 1863 print), to illustrate a poem by Zacharie Astruc; 1868 <i>Fleur exotique</i>, inspired by Goya, to illustrate a sonnet by Armand Renaud, published by Philippe Burty; 1875 illustrations for Poe's 1845 <i>The Raven</i>, translated by Mallarmé (<i>Le Corbeau</i>)."
       ],
-      "influences": [
+      "influenced by": [
         "Francisco de Goya. Example are <i>On the Prado II</i> (1863, etching and aquatint) (Tinterow 2003, p.393) and <i>Fleur exotique</i> (1868, etching and aquatint), an illustration for a sonnet by Armand Renaud, published by Philippe Burty, [Metropolitan 64.649.1](https://www.metmuseum.org/art/collection/search/337433)].",
         "Diego Velázquez: to Henri Fantin-Latour (3 Sept 1865): 'ce Vélasquez qui à lui tout seul vaut le voyage... C'est le peintre des peintres'. 'J'ai, dit-il essayé de faire un type de Paris en mettant dans l'exécution la naïveté du métier que j'ai trouvée chez Vélasquez' (Monneret 1987, p.478)",
         "Italian painters such as Titian (copy after <i>The Madonna of the Rabbit</i>, c.1850-60), Filippino Lippi (copy after <i>Portrait of the Artist</i>, c.1857), Andrea del Sarto (copy after <i>Standing Man</i>, c.1853-57)",
@@ -3972,7 +3970,7 @@
       ],
       "collector of Goya's works": "works attributed to Goya in his 1878 sale: <i>Enfant jouant au moine</i>, <i>Enfant jouant au soldat</i>, <i>Petite-fille de l'auteur</i> and <i>Nature morte</i>. The latter is [<i>Still Life with Golden Bream</i>](https://emuseum.mfah.org/objects/26077/still-life-with-golden-bream) (1808-12), Houston MFA 94.245.",
       "link to Goya's work": "during his trip to Spain in 1864, he produced several Goya-related drawings, such as <i>Goya à la Quinta</i> and <i>Goya et la duchesse d'Albe</i> (Centre de documentation du Musée d'Orsay) (Juberías Gracia 2022).",
-      "sale": "Hôtel Drouot, 11-12 April 1878 (catalogue by Ernest Chesneau).",
+      "sales": "Hôtel Drouot, 11-12 April 1878 (catalogue by Ernest Chesneau).",
       "founder of": [
         "Société japonaise du Jinglar (1867), with 9 other artists.",
         "The journal <i>L'Espagne nouvelle</i> (1872), in Madrid."
@@ -4216,7 +4214,7 @@
       "profession": "femme de lettres, translator, writer",
       "writes in": "<i>Revue encyclopédique</i>",
       "author of": "the translations of <i>Uncle Tom's Cabin</i> (1852) by Harriet Beecher Stowe, the memoirs of Lord Byron, the works of Walter Scott, and four works by Charles Dickens, among others. She also authored over forty books, including a life of Byron, published with an introduction by Stendhal. She co-authored with Adélaïde de Montgolfier a number of children's books (Buell Hale 1874, p.583-84)",
-      "participated in": "a project after the 1830 Revolution to help General Lafayette establish public libraries in France, but it did not succeed (Buell Hale 1874, p.583-84)",
+      "participates in": "a project after the 1830 Revolution to help General Lafayette establish public libraries in France, but it did not succeed (Buell Hale 1874, p.583-84)",
       "founder of": "La Ruche, journal d'études familière (with Adélaïde de Montgolfier), a monthly magazine dedicated to the education of young women (Buell Hale 1874, p.583-84)",
       "curiosities": [
         "She was buried alongside her close friend Adélaïde de Montgolfier (and her son, Louis Belloc) at La Celle-Saint-Cloud.",
@@ -5160,7 +5158,7 @@
       "lives in": "Reus, Paris, Rome (1868, 1873-74), Granada (2 years), Seville",
       "exhibitions": "Madrid, 1867, at Federico de Madrazo's studio; Paris 1870, Adolphe Goupil (with very favorable criticism by Théophile Gautier)",
       "friends": "Martín Rico, Jules Worms, Eduardo Zamacois, Raimundo de Madrazo, Ricardo de Madrazo",
-      "in Rome": "1857-60 (grant from the Diputación de Barcelona), 1868, 1873",
+      "in Italy": "Rome: 1857-60 (grant from the Diputación de Barcelona), 1868, 1873",
       "influenced by": "Orientalist painters such as Eugène Delacroix and Eugène Fromentin; also Horace Vernet and Alexandre-Gabriel Decamps. Writers such as Goethe and Théophile Gautier. Composers such as Charles Gounod.",
       "sales": "Paris 1875 (posthumous): his works sold at exorbitant prices",
       "bibliography": [
@@ -5437,7 +5435,7 @@
       "nationality": "French",
       "profession": "banker; accountant",
       "in Spain": "he lived in Pamplona (before 1804)",
-      "in Bordeaux": "from 1804",
+      "in France": "Bordeaux: from 1804",
       "founder of": "Caja de Ahorros de Burdeos (1819)",
       "works as": "Director of the Banco de Burdeos (after 1819); member of the Chamber of Commerce (1827); Parliament member (1830)",
       "political views": "liberal: elected member of Parliament with the 1830 Revolution",
@@ -5631,7 +5629,7 @@
       "author of": "4,000 lithographs, 1,000 woodcuts, 1,000 drawings, 500 paintings and 100 sculptures. From 1850 and then in c.1867 he portrayed the recurring theme of Don Quixote (Don Quijote).",
       "masters": "Alexandre Lenoir (from 1822)",
       "influenced by": "Nicolas-Toussaint Charlet; Francisco de Goya",
-      "works in": "<i>La Silhouette</i> (from 1829, for Charles Philipon), <i>La Caricature</i> (from 1830), <i>Le Charivari</i> (from 1832)",
+      "works for": "<i>La Silhouette</i> (from 1829, for Charles Philipon), <i>La Caricature</i> (from 1830), <i>Le Charivari</i> (from 1832)",
       "patrons": "Adolphe Beugniet, Paul Durand-Ruel",
       "studies in": "Académie Suisse (from 1823)",
       "political views": "strongly anti-monarchist and anticlerical. In 1832 he was detained in the prison of Sainte-Pélagie (Paris) for the caricature 'Gargantua' (1831), which depicted King Louis-Philippe as the Rabelaisian monster sitting in a <i>chaise percée</i> while eating the civilians' contributions and defecating decorations and public jobs.",
@@ -5666,7 +5664,7 @@
       "masters": "Antoine Gros: painting, 1819-21 (alongside Decamps, Bonington and Charlet); Charlet: lithography, 1823.",
       "author of": "<i>Histoire de Polichinelle enfant prodigue</i> (early 1820s); <i>Histoire de Touche-à-tout, le mauvais sujet</i> (early 1820s); <i>Aux prolétaires</i> (1838); <i>Parodie du Juif errant </i> (1845), inspired by Eugène Sue; <i>Le Floueur</i> (1850); <i>Bibliothèque pour rire, le Musée anglo-français</i> (1855-57) with Gustave Doré",
       "founder of": "Maison Aubert publishing house at passage Véro-Dodat (with his brother-in-law Gabriel Aubert); <i>La Caricature</i> (1830-39); <i>Le Charivari</i> (1832-1837); <i>Journal pour rire</i> (1848-55).",
-      "works in": "<i>La Silhouette</i> (1829): co-creator, editor and draughtsman",
+      "works for": "<i>La Silhouette</i> (1829): co-creator, editor and draughtsman",
       "studies in": "École nationale supérieure des beaux-arts de Lyon",
       "address": "rue des Boulangers (1830); rue de la Bourse 1 (1841); 20 rue Bergère (1862)",
       "friends": "Honoré Daumier; Honoré de Balzac; Gabriel Aubert (brother-in-law and business partner); J. J. Grandville",
@@ -5693,7 +5691,7 @@
         "Book illustrations: <i>Fables de La Fontaine</i> (1838-40, 258 woodcuts); Swift's <i>Voyages de Gulliver</i> (1838, 346 woodcuts); Defoe's <i>Robinson Crusoe</i> (1840); Lavalette's <i>Fables</i> (1841); Florian's <i>Fables</i> (1842); <i>Scènes de la vie privée et publique des animaux</i> (1842, 320 wooducts) (with contributions by Honoré de Balzac, Charles Nodier and George Sand); Forgues (Old Nick)'s <i>Petites misères de la vie humaine</i> (1843); <i>Un autre monde</i> (1844, 185 woodcuts); Old Nick, Taxile Delord, A. Achard's <i>Cent Proverbes</i> (1845); <i>Les Fleurs animées</i> (1847); Cervantes's <i>Don Quichotte</i> (1848: posthumous).",
         "Collective works: Béranger's <i>Chansons</i>; Amable Tastu's <i>Le Livre des enfants</i> (1836, 29 woodcuts); Maurice Alhoy, Louis Huart & Charles Philipon's <i>Musée pour rire, dessins par tous les caricaturistes de Paris</i> (1839); <i>Les Français peints par eux-mêmes</i> (1840, 18 woodcuts); Louis Huart's <i>Museum parisien, histoire physiologique, pittoresque, philosophique et grotesque de toutes les bêtes curieuses de Paris et de la banlieue [...]</i> (1841) (with Honoré Daumier, Gavarni, Traviès); Boitard's <i>Le Jardin des Plantes</i> (1842); Boccaccio's <i>Contes</i> (1846, 1 woodcut); L. Reybaud's <i>Jérôme Paturot à la recherche d'une position sociale</i> (1846)."
       ],
-      "works in": "<i>La Silhouette</i> (1829-31: 9 lithographs), <i>La Caricature</i> (1830-35) (then <i>La Caricature provisoire</i> from 1838), <i>Le Charivari</i> (1832-35: 106 lithographs), <i>La Lithographie mensuelle</i> (1832-34), <i>Journal des enfants</i> (1833), <i>Le magasin pittoresque</i> (1833-57: 67 woodcuts), <i>Chronique de Paris</i> (1835-36: 4 woodcuts), <i>Le Monde dramatique</i> (1834-35), <i>La Revue des peintres</i> (1834-35), <i>Le Musée parisien</i> (1835), <i>Le Figaro</i> (1837), <i>La Gazette des enfants</i> (1840), <i>Musée</i> ou <i>Magasin comique</i> by Philipon (1842), <i>L'Illustration</i> (1843-45), <i>Le livre des petits enfants</i> (1843).",
+      "works for": "<i>La Silhouette</i> (1829-31: 9 lithographs), <i>La Caricature</i> (1830-35) (then <i>La Caricature provisoire</i> from 1838), <i>Le Charivari</i> (1832-35: 106 lithographs), <i>La Lithographie mensuelle</i> (1832-34), <i>Journal des enfants</i> (1833), <i>Le magasin pittoresque</i> (1833-57: 67 woodcuts), <i>Chronique de Paris</i> (1835-36: 4 woodcuts), <i>Le Monde dramatique</i> (1834-35), <i>La Revue des peintres</i> (1834-35), <i>Le Musée parisien</i> (1835), <i>Le Figaro</i> (1837), <i>La Gazette des enfants</i> (1840), <i>Musée</i> ou <i>Magasin comique</i> by Philipon (1842), <i>L'Illustration</i> (1843-45), <i>Le livre des petits enfants</i> (1843).",
       "knows Goya's works": "the <i>Caprichos</i> by 1829 (perhaps via Dominique Vivant Denon's set, available at the BnF since 1827)",
       "portrayed by": "Émile Lassalle, 1840",
       "archives": "Musée des beaux-arts de Nancy (1,432 drawings), Musée lorrain (58 drawings),  Bibliothèque publique de Nancy (522 drawings), Bibliothèque nationale de France (BnF) (15 drawings), Musée Carnavalet (50 drawings)",
@@ -5718,7 +5716,7 @@
       "in Paris": "from c.1838",
       "profession": "writer, art critic, journalist, literary critic, art historian, novelist",
       "works as": "Conservateur de musée (Musée national de Céramique), from 1876",
-      "works in": "<i>L'Artiste</i>, <i>Revue de Paris</i>, <i>The Athenaeum</i>, <i>Réalisme</i>",
+      "works for": "<i>L'Artiste</i>, <i>Revue de Paris</i>, <i>The Athenaeum</i>, <i>Réalisme</i>",
       "friends": "Victor Hugo; Gustave Courbet; Viollet-le-Duc; Édouard Manet",
       "member of": "Société héliographique",
       "decorations/awards": "Chevalier de la Légion d'honneur (1867)",
@@ -6104,7 +6102,7 @@
       "profession": "engraver",
       "studies in": "Real Academia de San Carlos; RABASF",
       "works as": "grabador de cámara honorario (1799); grabador de cámara vacante (1815); honorary director of the Real Academia de San Carlos; académico de mérito of the RABASF; director of the Calcografía Nacional; correspondent of the Académie (Paris).",
-      "works in": "Real Calcografía (1792)",
+      "works for": "Real Calcografía (1792)",
       "lives in": "Valencia, Madrid, Cádiz",
       "trips": "France; Italy",
       "in France": [
@@ -6287,7 +6285,7 @@
       "in Paris": "from c.1828",
       "lives in": "Dresden; London; Paris",
       "editor of": "prints by Paul Gavarni, Achille Devéria and others; also after Paul Delaroche, Léopold Robert, Franz Xaver Winterhalter",
-      "works with": "Adolphe Goupil",
+      "collaborates with": "Adolphe Goupil",
       "founder of": "'Rittner & Goupil' in 1829",
       "bibliography": "Lanzarote Guiral 2016; McIntosh DeCourcy, 'The origins of the Maison Goupil in the age of Romanticism', <i>The British Art Journal</i>, vol.5, no.1, 2004, pp.64-76; Díez 1994",
       "websites": "[Wikipedia](https://de.wikipedia.org/wiki/Heinrich_Rittner)",
@@ -6423,7 +6421,7 @@
         "Painting: <i>Washerwomen of La Varenne</i>; <i>A Landscape, Outskirts of Azañón</i>, 1859, Prado; <i>Swiss Landscape</i>, 1862, Prado; <i>A Summer Day on the Seine</i>, 1870-75, Thyssen Málaga; <i>The Tower of the Ladies in the Alhambra of Granada</i>, 1871, Prado; <i>Mouth of the Bidasoa</i>, 1872, Prado; <i>The Riva degli Schiavoni in Venice</i>, 1873; <i>Door of a House in Toledo</i>, 1875-78, Prado; <i>Courtyard of the Palace of the Dukes of Venice</i>, 1883, Santander collection",
         "Essays: <i>Memories of My Life</i>, 1907 (dedicated to his friend Aureliano de Beruete)"
       ],
-      "awards/decorations": "Légion d'Honneur (1878); Commander of the Order of Isabella the Catholic",
+      "decorations/awards": "Légion d'Honneur (1878); Commander of the Order of Isabella the Catholic",
       "bibliography": [
         "Exhibition catalogues: Javier Barón, <i>The Landscape Painter Martín Rico (1833-1908)</i>, Prado, 2012; <i>The Ramón de Errazu Legacy: Rico, Fortuny and Madrazo</i>, Prado, 2005, pp.89-93.",
         "Other publications: Carlos G. Navarro, <i>The 19th Century at the Prado</i>, 2007, pp.485-86; E. Lafuente Ferrari, <i>Brief History of Spanish Painting</i>, II, pp.514-15, 1987.",
@@ -6462,7 +6460,7 @@
       "trips": "China; Japan; Egypt; Palestine; Morocco (1863): with Mariano Fortuny y Marsal",
       "author of": "<i>Mendigo de Tánger</i>, <i>Mujeres judías de Tánger</i>, <i>Asalto a un barrio judío</i> (c.1865, Prado), <i>Interior con moros</i> (c.1870, Prado), <i>María Belé Berenguer y Rodríguez</i> (c.1870, Prado), <i>Escena en el desierto</i>, <i>Caravana en el desierto</i>. <i>Charon's boat</i> (possibly inspired by Géricault and Eugène Delacroix) (Pompey 1959, p.219). <i>Carga de caballería mora</i>.",
       "works as": "illustrator (Serafín Estébanez Calderón, <i>Escenas andaluzas</i>)",
-      "portraits": "Raimundo de Madrazo, oil on canvas, 1866",
+      "portrayed by": "Raimundo de Madrazo, oil on canvas, 1866",
       "websites": "Prado, [authors](https://www.museodelprado.es/coleccion/artista/francisco-lameyer-y-berenguer/ffc19479-853b-416c-b2d2-548acbbde03a); Prado, [encyclopedia](https://www.museodelprado.es/aprende/enciclopedia/voz/lameyer-y-berenguer-francisco/345d3891-c175-480c-b0b2-12017321eabb)",
       "bibliography": "<i>Pintura española del siglo XIX. Del neoclasicismo al modernismo: obras maestras del Museo del Prado y colecciones españolas</i>, 1992; E. Arias Anglés, <i>Pintura Orientalista Española: 1830-1930</i>, 1988; Lafuente Ferrari 1987; Manuel Ossorio y Bernard, <i>Galería biográfica de artistas españoles del siglo XIX [1883-1884]</i>, 1975, p.362; R. Santos Torroella, <i>Alenza, Lucas, Lameyer</i>, 1971; Francisco Pompey, 'Francisco Lameyer en Marruecos', <i>África: revista de acción española</i>, t.16, no.209, 1959, pp.217-19; Félix Boix, <i>Francisco Lameyer. Pintor, dibujante y grabador. 1825-1877: apuntes biográficos y notas acerca de su obra</i>, 1919",
       "image": "https://www.goyanetwork.com/images/Lameyer.jpg",
@@ -6516,7 +6514,7 @@
       "authorities": {
         "rah": "https://historia-hispanica.rah.es/biografias/27434-eugenio-lucas-velazquez"
       },
-      "awards/decorations": "Caballero de la orden de Carlos III (1853, Isabel II)",
+      "decorations/awards": "Caballero de la orden de Carlos III (1853, Isabel II)",
       "bibliography": "<i>El siglo XIX en el Prado</i>, exh. cat., Museo del Prado, 2007; 'Lucas Velázquez, Eugenio', en F. Calvo Serraller (dir.), Enciclopedia del Museo del Prado, vol. IV, 2006, pp.1428-1430; E. Arias Anglés, 'Precisiones en torno al orientalismo de Lucas y Lameyer', <i>Archivo Español de Arte</i>, no.283, 1998, pp.241-258; <i>Eugenio Lucas (1817-1870)</i>, exh. cat., Zaragoza, Museo Camón Aznar, 1984; José Manuel Arnaiz, <i>Eugenio Lucas. Su vida y su obra</i>, 1981; E. Pardo Canalís, 'El mundo ignorado de Eugenio Lucas', <i>Goya</i>, no.116, 1973, pp.70-75; J. Baticle, 'Eugenio Lucas et les satélites de Goya', <i>La Revue du Louvre</i>, no.3, 1972, pp.163-175; J. López Rey, 'Disentangling Goya from Lucas', <i>Art News</i>, vol.55, no.1, 1956; F. de la Presa, <i>El Pintor Eugenio Lucas Padilla y su tiempo</i>, 1956; Juan Antonio Gaya Nuño, <i>Eugenio Lucas</i>, 1948; Elizabeth du Gué Trapier, <i>Eugenio Lucas y Padilla</i>, Hispanic Society of America, 1940; F. Zapater, <i>Colección de cuatrocientas cuarenta y nueve reproducciones de Cuadros, Dibujos y Aguafuertes de Don Francisco de Goya, precedidos de un Epistolario</i>, 1924; F. Boix, <i>Exposición de Dibujos Originales. 1750 a 1860</i>, exh. cat., Sociedad Española de Amigos del Arte, 1922; R. Balsa de la Vega, <i>Eugenio Lucas</i>, 1911; Paul Lafond, 'Un disciple de Goya: Eugenio Lucas', <i>La Revue de L'Art ancien et moderne</i> (Paris), t.XX (July 1906), pp.37 and following; Théophile Gautier, <i>Les Beaux Arts en Europe</i>, 1856; Edmond About, <i>Voyage à travers L'Exposition des Beaux Arts</i>, 1855 (p.64); A. López Azcona, <i>El Madrid de Eugenio Lucas en la Colección Cerralbo</i>, 'Pieza del mes', Museo Cerralbo, April 2012",
       "websites": "[Eugenio Lucas Velázquez](https://www.museodelprado.es/aprende/enciclopedia/voz/lucas-velazquez-eugenio/111d6d90-2084-4455-a6fa-c4b20cffb456?searchid=4cf8495c-6220-977d-f8ea-5166a0b947d1), Museo del Prado, José Luis Díez; [RAH](https://historia-hispanica.rah.es/biografias/27434-eugenio-lucas-velazquez), Ángel Rodríguez Rebollo; Eugenio Lucas Velázquez y Eugenio Lucas Villaamil en el Museo Lázaro Galdiano, [CERES](https://ceres.mcu.es/pages/ResultSearch?Museo=LUCAS&txtSimpleSearch=Lucas%3Cb%3E%20Vel%E1zquez,%20%3C/b%3EEugenio&simpleSearch=0&hipertextSearch=1&search=advancedSelection&MuseumsSearch=LUCAS%7C&MuseumsRolSearch=56&listaMuseos) (red digital de colecciones de museos de España); [Museo del Prado: 'A French perspective on Goya's <i>Disparates</i>' (2026)](https://www.museodelprado.es/en/whats-on/new/a-french-perspective-on-goyas-disparates-the/c8845a1e-c359-7916-e2c9-20d31e8bf36e); [Banco de España: <i>Disparates</i> in <i>L'Art</i> (1877), copy from the five-copy deluxe edition](https://coleccion.bde.es/wca/en/secciones/coleccion/obras/disparates-g_2357.html); [Christie's, 29 Mar 2017, lot 71: <i>L'Art</i> 1877, vol. II, deluxe edition of 100 copies with the four <i>Disparates</i>](https://www.christies.com/en/lot/lot-6062623)",
       "image": "https://www.goyanetwork.com/images/Eugenio_Lucas.jpg",
@@ -6610,7 +6608,7 @@
       "parents": "Antoine-Nicolas Duchesne",
       "siblings": "Duchesne-Tauzin",
       "masters": "Jacques-Adrien Joly",
-      "works in": "Cabinet des Estampes, Bibliothèque royale (BnF), from 1795, at the age of 15, as junior assistant. Assistant Curator in 1832. Curator in Chief in 1839. Director of the Cabinet des Estampes (1838-1855). He catalogued the royal collections in Versailles.",
+      "works for": "Cabinet des Estampes, Bibliothèque royale (BnF), from 1795, at the age of 15, as junior assistant. Assistant Curator in 1832. Curator in Chief in 1839. Director of the Cabinet des Estampes (1838-1855). He catalogued the royal collections in Versailles.",
       "curiosities": "Freemason from the Order of the Temple with the rank of Grand Preceptor of North America [Biblissima](https://portail.biblissima.fr/ark:/43093/pdataed2954dfed940f117bdc7ad9c1d8f4041eb2d21c)",
       "decorations/awards": "chevalier de la Légion d'honneur (1833)",
       "author of": "<i>Musée Français: Recueil des plus beaux tableaux, statues, et bas-reliefs qui existaient au Louvre avant 1815</i>, c.1815; <i>De la gravure sur métal et sur bois et de ses divers procédés</i>, Paris (no date); <i>Essai sur les nielles, gravures des orfèvres florentins du XVe siècle</i>, Paris, 1826; <i>Musée de peinture et de sculpture</i>, 1828-1833; <i>Voyages d`un iconophile</i>, 1834; <i>Jeux de cartes tarots et de cartes numérales du XIVe au XVIIIe siècles</i>, Paris, 1844; <i>Recherches sur une ancienne galerie du Palais Mazarin où se trouve maintenant le département des Estampes de la Bibliothèque impériale</i>, Paris, 1854; <i>Description des estampes exposées dans la galerie de la Bibliothèque impériale, formant un aperçu historique des productions de l'art et de la gravure</i>, Paris, 1855.",
@@ -6676,7 +6674,7 @@
       "siblings": "Felipe Cardano y Bauzá (1778-1824): engraver and academic of the RABASF",
       "lives in": "Madrid (by 1817; from late 1818); Munich (c.1817-1818); Paris (c.1818). From 1823-1825: London and Paris. Obtains permission to go abroad as well in 1822 (Boix 1925, p.284).",
       "in Paris": "c.1818 to study lithography; from 1825",
-      "works in": "Dirección de Hidrografía (with his uncle, the naval officer and geographer Felipe Bauzá) (by 1817)",
+      "works for": "Dirección de Hidrografía (with his uncle, the naval officer and geographer Felipe Bauzá) (by 1817)",
       "students": "Cardano would teach lithography to artists such as José de Madrazo, Carlos Luis de Ribera, Vicente López and Francisco de Goya",
       "studies in": [
         "Escuela de Pilotos de Cartagena.",
@@ -6769,7 +6767,7 @@
         "A significant portion of the Demidov collection, housed in 14 rooms at San Donato, was dispersed through a series of sales and public auctions. This included works from the “musée napoléonien” established on Elba by Anatoly Nikolaievich Demidov, 1st Prince of San Donato, as well as souvenirs that had largely been transferred to him by his father-in-law, Jérôme Bonaparte (Wikipedia).",
         "As a philanthropist, he created schools, universities, libraries, hospitals and pharmacies. He also helped to complete the Cathedral of Santa Maria del Fiore in Florence."
       ],
-      "awards/decorations": "Master of the Hunt, Russia, 1871; Order of Saints Maurice and Lazarus, Italy; Order of the Crown of Italy, Italy; Honorary Citizen of Florence, Italy; Imperial Order of Saint Stanislaus, Russia, 1st class",
+      "decorations/awards": "Master of the Hunt, Russia, 1871; Order of Saints Maurice and Lazarus, Italy; Order of the Crown of Italy, Italy; Honorary Citizen of Florence, Italy; Imperial Order of Saint Stanislaus, Russia, 1st class",
       "in Paris": "c.1859-c.1867; 1869",
       "lives in": "Paris; Florence",
       "address": "Villa San Donato (Florence); Villa Pratolino (Villa Demidoff)",
@@ -8356,7 +8354,7 @@
       "to": "Francisco de Goya",
       "connection_level": "secondary?",
       "relationship type": "Goya must have known at least indirectly Giambattista Tiepolo because he was an important court painter when Goya was a young aspirant, but there is no evidence of direct encounters",
-      "influencia": "Goya was influenced by Tiepolo"
+      "influence": "Goya was influenced by Tiepolo"
     },
     {
       "_edge_id": "G.D. Tiepolo-GOYA",
