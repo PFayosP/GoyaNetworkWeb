@@ -6734,7 +6734,7 @@
     },
     {
       "id": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
-      "also known as": "Prince of San Donato",
+      "also known as": "Prince of San Donato; Demidoff",
       "label": "Demidov",
       "life dates": "1839-1885",
       "sex": "male",
@@ -18289,8 +18289,47 @@
       "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
       "to": "Charles Yriarte",
       "connection_level": "secondary",
-      "relationship": "No documented personal contact. Their link is a book object: Demidov most probably owned copy no. 5 of the grand-luxe issue of <i>L'Art</i> (1877, vols. VIII-IX; only five copies printed, bound by Marius-Michel for 'Prince Demidoff'), in which Yriarte's four-part text on Goya's etchings was published (pp. 3-10, 33-40, 56-60, 78-83) together with the first edition of the four <i>Disparates</i> not included in <i>Los Proverbios</i> (1864): 'Lluvia de toros', 'Otras leyes para el pueblo', '¡Qué guerrero!' and 'Una reina del circo'. Each plate appears in four impressions: the lettered state in black on laid paper, plus three before-letter proofs (reddish-brown ink on Whatman wove, black on Japan paper, black on vellum). The only complete copy known, it was acquired in December 2026 by the Fundación Amigos del Museo del Prado and American Friends of the Prado Museum and donated to the Museo del Prado; see [link](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)",
+      "relationship type": "No documented personal contact. Their link is a book object: Demidov most probably owned copy no. 5 of the grand-luxe issue of <i>L'Art</i> (1877, vols. VIII-IX; only five copies printed, bound by Marius-Michel for 'Prince Demidoff'), in which Yriarte's four-part text on Goya's etchings was published (pp. 3-10, 33-40, 56-60, 78-83) together with the first edition of the four <i>Disparates</i> not included in <i>Los Proverbios</i> (1864): 'Lluvia de toros', 'Otras leyes para el pueblo', '¡Qué guerrero!' and 'Una reina del circo'. Each plate appears in four impressions: the lettered state in black on laid paper, plus three before-letter proofs (reddish-brown ink on Whatman wove, black on Japan paper, black on vellum). The only complete copy known, it was acquired in December 2026 by the Fundación Amigos del Museo del Prado and American Friends of the Prado Museum and donated to the Museo del Prado; see [link](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)",
       "websites": "[Museo del Prado (Instagram): curator's video on Demidov's <i>Disparates</i> copy](https://www.instagram.com/p/DguQEWak-H2/)"
+    },
+    {
+      "_edge_id": "Demidov-Lucas",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Eugenio Lucas Velázquez",
+      "connection_level": "secondary",
+      "relationship type": "No documented personal contact. They are linked through Goya's last four <i>Disparates</i> plates.",
+      "link to Goya's work": "The four <i>Disparates</i> plates not included in <i>Los Proverbios</i> (1864) belonged to Lucas. After his death in 1870 they left Spain and were acquired by the magazine <i>L'Art</i> (Paris), which published them in 1877. The impressions in the grand-luxe copy of <i>L'Art</i> most probably owned by Demidov were printed from these plates (see Demidov's and Lucas's nodes)."
+    },
+    {
+      "_edge_id": "Demidov-Gautier",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Théophile Gautier",
+      "connection_level": "secondary",
+      "relationship type": "mention (of the Demidov family)",
+      "mentions": "1837, 8 May, 'Vente de la galerie de l'Élysée-Bourbon', <i>Charte de 1830</i>: 'Si j'étais M. Hope, M. le duc de Sunderland, M. Demidoff, ou tout autre millionnaire, trillionnaire ou billionnaire, au lieu d'acheter à des prix insensés des tableaux usés repeints et vernis à outrance de maîtres [...]'. As Pavel Pavlovich was born in 1839, Gautier refers to an older member of the Demidov family, most likely his uncle Anatoly Nikolaievich Demidov or his father Pavel Nikolaievich Demidov."
+    },
+    {
+      "_edge_id": "Demidov-J. Bonaparte",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Joseph Bonaparte",
+      "connection_level": "secondary",
+      "relationship type": "relatives by marriage (indirect): Joseph Bonaparte was the brother of Jérôme Bonaparte, the father-in-law of Demidov's uncle Anatoly Nikolaievich Demidov, 1st Prince of San Donato. The Demidov collection included Napoleonic souvenirs largely transferred to Anatoly by Jérôme (see Demidov's node)."
+    },
+    {
+      "_edge_id": "Demidov-Delacroix",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Eugène Delacroix",
+      "connection_level": "secondary",
+      "relationship type": "the Demidov family collection included works by Delacroix",
+      "collection": "The Demidov family collection included Delacroix's <i>Christopher Columbus and his son at La Rábida</i> (see Demidov's node)."
+    },
+    {
+      "_edge_id": "Demidov-Delaroche",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Paul Delaroche",
+      "connection_level": "secondary",
+      "relationship type": "the Demidov family collection included works by Delaroche",
+      "collection": "The Demidov family collection included Delaroche's <i>Execution of Lady Jane Grey</i> (National Gallery, London), acquired at the 1834 Paris Salon by Demidov's uncle Anatoly Nikolaievich Demidov (see Demidov's node)."
     }
   ]
 }

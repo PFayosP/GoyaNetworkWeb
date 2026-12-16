@@ -6764,7 +6764,7 @@
     },
     {
       "id": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
-      "also known as": "Príncipe de San Donato",
+      "also known as": "Príncipe de San Donato; Demidoff",
       "label": "Demidov",
       "life dates": "1839-1885",
       "sex": "male",
@@ -18314,8 +18314,47 @@
       "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
       "to": "Charles Yriarte",
       "connection_level": "secondary",
-      "relationship": "No hay constancia de contacto personal. Su vínculo es un objeto bibliográfico: Demidov probablemente poseyó el ejemplar n.º 5 de la tirada de gran lujo de <i>L'Art</i> (1877, vols. VIII-IX; solo se imprimieron cinco ejemplares, encuadernado por Marius-Michel para el 'Prince Demidoff'), en el que se publicó el texto en cuatro partes de Yriarte sobre los aguafuertes de Goya (pp. 3-10, 33-40, 56-60, 78-83) junto con la primera edición de los cuatro <i>Disparates</i> no incluidos en <i>Los Proverbios</i> (1864): 'Lluvia de toros', 'Otras leyes para el pueblo', '¡Qué guerrero!' y 'Una reina del circo'. Cada plancha aparece en cuatro estampaciones: el estado con letra en negro sobre papel verjurado, más tres pruebas antes de la letra (tinta pardo rojiza sobre papel avitelado Whatman, negro sobre papel japón, negro sobre vitela). Único ejemplar completo conocido, fue adquirido en diciembre de 2026 por la Fundación Amigos del Museo del Prado y American Friends of the Prado Museum, que lo donaron al Museo del Prado; véase [enlace](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)",
+      "relationship type": "No hay constancia de contacto personal. Su vínculo es un objeto bibliográfico: Demidov probablemente poseyó el ejemplar n.º 5 de la tirada de gran lujo de <i>L'Art</i> (1877, vols. VIII-IX; solo se imprimieron cinco ejemplares, encuadernado por Marius-Michel para el 'Prince Demidoff'), en el que se publicó el texto en cuatro partes de Yriarte sobre los aguafuertes de Goya (pp. 3-10, 33-40, 56-60, 78-83) junto con la primera edición de los cuatro <i>Disparates</i> no incluidos en <i>Los Proverbios</i> (1864): 'Lluvia de toros', 'Otras leyes para el pueblo', '¡Qué guerrero!' y 'Una reina del circo'. Cada plancha aparece en cuatro estampaciones: el estado con letra en negro sobre papel verjurado, más tres pruebas antes de la letra (tinta pardo rojiza sobre papel avitelado Whatman, negro sobre papel japón, negro sobre vitela). Único ejemplar completo conocido, fue adquirido en diciembre de 2026 por la Fundación Amigos del Museo del Prado y American Friends of the Prado Museum, que lo donaron al Museo del Prado; véase [enlace](https://www.museodelprado.es/actualidad/multimedia/la-historia-del-ejemplar-unico-de-la-revista-lart/3e818eae-5667-404f-b03e-0c3a2944e7e3)",
       "websites": "[Museo del Prado (Instagram): vídeo de la conservadora sobre el ejemplar de los <i>Disparates</i> de Demidov](https://www.instagram.com/p/DguQEWak-H2/)"
+    },
+    {
+      "_edge_id": "Demidov-Lucas",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Eugenio Lucas Velázquez",
+      "connection_level": "secondary",
+      "relationship type": "No hay constancia de contacto personal. Les vinculan las planchas de los cuatro últimos <i>Disparates</i> de Goya.",
+      "link to Goya's work": "Las cuatro planchas de los <i>Disparates</i> no incluidas en <i>Los Proverbios</i> (1864) pertenecieron a Lucas. Tras su muerte en 1870 salieron de España y fueron adquiridas por la revista <i>L'Art</i> (París), que las publicó en 1877. Las estampaciones del ejemplar de gran lujo de <i>L'Art</i> que probablemente poseyó Demidov se imprimieron a partir de estas planchas (véanse los nodos de Demidov y de Lucas)."
+    },
+    {
+      "_edge_id": "Demidov-Gautier",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Théophile Gautier",
+      "connection_level": "secondary",
+      "relationship type": "mención (de la familia Demidov)",
+      "mentions": "1837, 8 de mayo, 'Vente de la galerie de l'Élysée-Bourbon', <i>Charte de 1830</i>: 'Si j'étais M. Hope, M. le duc de Sunderland, M. Demidoff, ou tout autre millionnaire, trillionnaire ou billionnaire, au lieu d'acheter à des prix insensés des tableaux usés repeints et vernis à outrance de maîtres [...]'. Como Pavel Pávlovich nació en 1839, Gautier se refiere a un miembro anterior de la familia Demidov, muy probablemente su tío Anatoli Nikoláievich Demidov o su padre Pavel Nikoláievich Demidov."
+    },
+    {
+      "_edge_id": "Demidov-J. Bonaparte",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Joseph Bonaparte",
+      "connection_level": "secondary",
+      "relationship type": "parientes políticos (indirectos): José Bonaparte era hermano de Jérôme Bonaparte, suegro del tío de Demidov, Anatoli Nikoláievich Demidov, I príncipe de San Donato. La colección Demidov incluía recuerdos napoleónicos transferidos en gran parte a Anatoli por Jérôme (véase el nodo de Demidov)."
+    },
+    {
+      "_edge_id": "Demidov-Delacroix",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Eugène Delacroix",
+      "connection_level": "secondary",
+      "relationship type": "la colección de la familia Demidov incluía obras de Delacroix",
+      "collection": "La colección de la familia Demidov incluía <i>Cristóbal Colón y su hijo en La Rábida</i> de Delacroix (véase el nodo de Demidov)."
+    },
+    {
+      "_edge_id": "Demidov-Delaroche",
+      "from": "Pavel Pavlovich Demidov, 2nd Prince of San Donato",
+      "to": "Paul Delaroche",
+      "connection_level": "secondary",
+      "relationship type": "la colección de la familia Demidov incluía obras de Delaroche",
+      "collection": "La colección de la familia Demidov incluía <i>La ejecución de Lady Jane Grey</i> de Delaroche (National Gallery, Londres), adquirida en el Salón de París de 1834 por el tío de Demidov, Anatoli Nikoláievich Demidov (véase el nodo de Demidov)."
     }
   ]
 }
