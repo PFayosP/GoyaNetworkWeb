@@ -8184,7 +8184,7 @@
       "connection_level": "direct",
       "relationship type": "conocidos",
       "know each other since": "hacia 1846",
-      "influencia": "La famosa obra de Zorrilla <i>Don Juan Tenorio</i> (1844) se inspiró en <i>El burlador de Sevilla</i> de Tirso de Molina (1612-25) de Tirso de Molina y <i>Don Juan de Marana</i> de Dumas (a su vez inspirada en <i>Les Âmes du purgatoire</i> de Prosper Mérimée)"
+      "influence": "La famosa obra de Zorrilla <i>Don Juan Tenorio</i> (1844) se inspiró en <i>El burlador de Sevilla</i> de Tirso de Molina (1612-25) de Tirso de Molina y <i>Don Juan de Marana</i> de Dumas (a su vez inspirada en <i>Les Âmes du purgatoire</i> de Prosper Mérimée)"
     },
     {
       "_edge_id": "Hugo-Zorrilla",
@@ -8193,7 +8193,7 @@
       "connection_level": "direct",
       "relationship type": "conocidos; influencia",
       "know each other since": "hacia 1846",
-      "influencia": "El volumen de poemas de Zorrilla de 1837 se inspiró en Hugo y Lamartine"
+      "influence": "El volumen de poemas de Zorrilla de 1837 se inspiró en Hugo y Lamartine"
     },
     {
       "_edge_id": "Lamartine-Zorrilla",
@@ -8201,7 +8201,7 @@
       "to": "Alphonse de Lamartine",
       "connection_level": "secondary?",
       "relationship type": "influencia",
-      "influencia": "El volumen de poemas de Zorrilla de 1837 se inspiró en Lamartine y Hugo"
+      "influence": "El volumen de poemas de Zorrilla de 1837 se inspiró en Lamartine y Hugo"
     },
     {
       "_edge_id": "Musset-Zorrilla",
@@ -8436,7 +8436,7 @@
       "connection_level": "direct",
       "relationship type": "compañeros; empleador-empleado",
       "collaborations": "Mengs contribuyó a que Goya obtuviera su primer puesto en la corte de Madrid",
-      "influencia": "La obra <i>Crucifixión</i> (1780) de Goya, por la que fue aceptado en la Real Academia, estuvo muy influenciada por el modelo neoclásico de Mengs"
+      "influence": "La obra <i>Crucifixión</i> (1780) de Goya, por la que fue aceptado en la Real Academia, estuvo muy influenciada por el modelo neoclásico de Mengs"
     },
     {
       "_edge_id": "G.D. Tiepolo-Tiepolo",
@@ -8475,7 +8475,7 @@
       "to": "Francisco de Goya",
       "connection_level": "¿secundaria?",
       "relationship type": "Goya debió conocer al menos de forma indirecta a Tiepolo padre porque éste era un importante pintor de corte cuando Goya era un joven aspirante, pero no hay constancia de encuentros directos",
-      "influencia": "Goya fue influenciado por Tiepolo"
+      "influence": "Goya fue influenciado por Tiepolo"
     },
     {
       "_edge_id": "G.D. Tiepolo-GOYA",
@@ -11156,7 +11156,7 @@
       "to": "Mariano Fortuny y Madrazo",
       "connection_level": "direct",
       "relationship type": "parientes: tío-sobrino",
-      "influencia": "Raimundo influyó en su sobrino",
+      "influence": "Raimundo influyó en su sobrino",
       "strength": 1
     },
     {
@@ -11328,7 +11328,7 @@
       "to": "Victor Hugo",
       "connection_level": "direct",
       "relationship type": "conocidos; colegas",
-      "influencia": "Astruc viajó a España llevando consigo la influencia de los escritos de Hugo y Gautier, que 'forjaron en su mente la imagen de una España de aires románticos' [...] 'esa visión fantaseada, entre pintoresca y romántica, nunca le abandonó' (Cantenot 2017, resumen).",
+      "influence": "Astruc viajó a España llevando consigo la influencia de los escritos de Hugo y Gautier, que 'forjaron en su mente la imagen de una España de aires románticos' [...] 'esa visión fantaseada, entre pintoresca y romántica, nunca le abandonó' (Cantenot 2017, resumen).",
       "portraits": "La máscara facial de Hugo es representada por Astruc en su escultura <i>Le Marchand de masques</i> (1883, Jardín de Luxemburgo), que también representa a Corot, Alexandre Dumas père, Berlioz, Carpeaux, Faure, Eugène Delacroix, Honoré de Balzac y Barbey d'Aurevilly.",
       "collaborations": "Hugo escribió el epílogo de <i>Les Quatorze Stations du Salon</i> (1859) de Astruc, con un prefacio de George Sand.",
       "bibliography": "Mathilde Cantenot 2017, Zacharie Astruc (1833-1907) et l'Espagne : à la rencontre d'un idéal, à l'épreuve du réel, École du Louvre, tesis"
@@ -11338,7 +11338,7 @@
       "from": "Zacharie Astruc",
       "to": "Théophile Gautier",
       "connection_level": "secondary; direct?",
-      "influencia": "Astruc viajó a España llevando consigo la influencia de los escritos de Hugo y Gautier, que 'forjaron en su mente la imagen de una España de aires románticos' [...] 'esa visión fantaseada, entre pintoresca y romántica, nunca le abandonó' (Cantenot 2017, resumen).",
+      "influence": "Astruc viajó a España llevando consigo la influencia de los escritos de Hugo y Gautier, que 'forjaron en su mente la imagen de una España de aires románticos' [...] 'esa visión fantaseada, entre pintoresca y romántica, nunca le abandonó' (Cantenot 2017, resumen).",
       "bibliography": "Mathilde Cantenot 2017, <i>Zacharie Astruc (1833-1907) et l'Espagne : à la rencontre d'un idéal, à l'épreuve du réel</i>, École du Louvre, tesis"
     },
     {
@@ -11726,7 +11726,7 @@
       "from": "Charles Nodier",
       "to": "Gustave Doré",
       "connection_level": "secondary?",
-      "influencia": "La obra de Doré <i>L'Histoire pittoresque, dramatique et caricaturale de la sainte Russie</i> (1854), considerada pionera del cómic, tiene la influencia de Rabelais, Sterne, Bürger, Töpffer, Cham y Nodier"
+      "influence": "La obra de Doré <i>L'Histoire pittoresque, dramatique et caricaturale de la sainte Russie</i> (1854), considerada pionera del cómic, tiene la influencia de Rabelais, Sterne, Bürger, Töpffer, Cham y Nodier"
     },
     {
       "_edge_id": "Davillier-Doré",
@@ -12734,7 +12734,7 @@
       "connection_level": "direct",
       "relationship type": "maestro-alumno",
       "know each other since": "1836",
-      "influencia": "<i>Familia de Don Gregorio López de Mollinedo</i> (1854, colección privada): La influencia de Delaroche se aprecia en las impresionantes cualidades táctiles, la perfección del dibujo, la fusión de luz y color lograda con pinceladas milimétricas de incalculable valor y la concepción cuasi fotográfica del conjunto (Wikipedia).",
+      "influence": "<i>Familia de Don Gregorio López de Mollinedo</i> (1854, colección privada): La influencia de Delaroche se aprecia en las impresionantes cualidades táctiles, la perfección del dibujo, la fusión de luz y color lograda con pinceladas milimétricas de incalculable valor y la concepción cuasi fotográfica del conjunto (Wikipedia).",
       "websites": "[Wikipedia](https://es.wikipedia.org/wiki/Carlos_Luis_de_Ribera_y_Fieve)",
       "added": "2025-09-06",
       "strength": 1
@@ -13557,7 +13557,7 @@
       "relationship type": "compañeros de trabajo",
       "know each other since": "al menos desde 1858",
       "collaborations": "Mantz y Gautier publican <i>Les Peintres vivants</i> (1858), con Arsène Houssaye",
-      "influencia": "En sus primeros años, Mantz se inspiró en los escritos de Gautier"
+      "influence": "En sus primeros años, Mantz se inspiró en los escritos de Gautier"
     },
     {
       "_edge_id": "A. Houssaye-E. Houssaye",
@@ -13615,7 +13615,7 @@
       "to": "Paul Mantz",
       "connection_level": "secondary?",
       "relationship type": "colegas; conocidos",
-      "influencia": "En sus primeros años, Mantz se inspiró en los escritos de Hugo",
+      "influence": "En sus primeros años, Mantz se inspiró en los escritos de Hugo",
       "collaborations": "Mantz escribió en la revista de Hugo <i>L'Événement</i> a partir de 1848"
     },
     {
@@ -18211,7 +18211,7 @@
       "connection_level": "direct",
       "relationship type": "compañeros de trabajo; conocidos",
       "know each other since": "hacia 1836",
-      "influencia": "La obra de Grandville <i>Scènes de la vie privée et publique des animaux</i> (1842) es un homenaje a la obra de Balzac <i>Scènes de la vie privée</i>, una sección de su obra <i>Comédie humaine</i>",
+      "influence": "La obra de Grandville <i>Scènes de la vie privée et publique des animaux</i> (1842) es un homenaje a la obra de Balzac <i>Scènes de la vie privée</i>, una sección de su obra <i>Comédie humaine</i>",
       "collaborations": [
         "Grandville realizó ilustraciones para La Chronique de Paris (c. 1836) de Balzac.",
         "Ambos colaboraron en Les Français peints par eux-mêmes (1840)",
@@ -18286,7 +18286,7 @@
       "connection_level": "secondary",
       "relationship type": "influenciado por Goya",
       "link to Goya": "Hugo descubre la obra de Goya probablemente alrededor de 1828-29, tal vez a través de su amigo Louis Boulanger",
-      "influencia": "Paul Guinard consideraba a Goya como el 'heredero espiritual' de Hugo por su uso de visiones pesadillescas e imágenes trágicas, así como por sus temas sensuales y picarescos (1957, p.102)",
+      "influence": "Paul Guinard consideraba a Goya como el 'heredero espiritual' de Hugo por su uso de visiones pesadillescas e imágenes trágicas, así como por sus temas sensuales y picarescos (1957, p.102)",
       "mentions of Goya": [
         "El poema 28 de Hugo en Feuilles d'Automne (1830) lleva el epígrafe 'Buen viaje! - GOYA-', una referencia al Capricho 64. El título de este poema es 'À mes amis S.-B. et L.B.', que probablemente sean Charles Agustin Sainte-Beuve y Louis Boulanger.",
         "En <i>Rayons et les ombres</i> (1839), Hugo comparó los gnomos de Goya con las brujas de Rembrandt y <i>La tentación de San Antonio</i> (1635) de Callot"
