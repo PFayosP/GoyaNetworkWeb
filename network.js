@@ -1441,9 +1441,8 @@ function handleInitialHash(retryCount = 0) {
 document.addEventListener('DOMContentLoaded', async function () {
   applyUIStrings();
 
-  if (CURRENT_LANG === 'es') {
-        sortSelectOptionsAlphabetically('professionFilter');
-      }
+  sortSelectOptionsAlphabetically('professionFilter');
+  sortSelectOptionsAlphabetically('nationalityFilter');
 
   const sel = document.getElementById('langSwitcher');
   if (sel) sel.value = CURRENT_LANG;
