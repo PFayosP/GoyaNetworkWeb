@@ -6,6 +6,7 @@
 
   const I18N = {
     en: {
+      BTN_MENU:"Menu ▼", BTN_CLUSTERS:"Clusters ▼", BTN_FILTERS:"Search Filters ▼",
       BTN_NETWORK:"Network", BTN_ABOUT:"About", BTN_PEOPLE:"People", BTN_PARTNERS:"Partners",
       BTN_ARTWORKS:"Goya's work", BTN_BIB:"Bibliography", BTN_CITE:"How to cite", BTN_MENTIONS:"Mentions", BTN_NEWS:"News", BTN_RELEVANT_LINKS:"Relevant links", BTN_CONTACT:"Contact",
       FUNDING_PARTNERS: "Funding Partners",
@@ -298,6 +299,7 @@
       `,
     },
     es: {
+      BTN_MENU:"Menú ▼", BTN_CLUSTERS:"Clústers ▼", BTN_FILTERS:"Filtros de búsqueda ▼",
       BTN_NETWORK:"Red", BTN_ABOUT:"Acerca de", BTN_PEOPLE:"Equipo", BTN_PARTNERS:"Colaboradores",
       BTN_ARTWORKS:"Obra de Goya", BTN_BIB:"Bibliografía", BTN_CITE:"Cómo citar", BTN_MENTIONS:"Menciones", BTN_NEWS:"Noticias", BTN_RELEVANT_LINKS:"Enlaces relevantes", BTN_CONTACT:"Contacto",
       FUNDING_PARTNERS: "Entidades financiadoras",
@@ -615,6 +617,11 @@
       ['.menu-content button[onclick*="contact"]','BTN_CONTACT'],
       ['#searchInput::placeholder','SEARCH_PH'],
       ['.search-button','BTN_SEARCH'],
+      ['#menuToggleBtn','BTN_MENU'],
+      ['#clustersToggleBtn','BTN_CLUSTERS'],
+      ['#filtersToggleBtn','BTN_FILTERS'],
+      ['#filterProfHeading','Profession'],
+      ['#filterNatHeading','Nationality'],
     ];
     map.forEach(([sel,key])=>{
       if (sel.endsWith('::placeholder')) {

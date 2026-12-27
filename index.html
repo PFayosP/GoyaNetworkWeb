@@ -993,7 +993,7 @@
     <div class="nav-buttons">
       <button onclick="showSection('network'); returnToNetworkHome();">Network</button>
       <div class="menu-dropdown">
-        <button class="menu-toggle" onclick="toggleMenuDropdown()">Menu ▼</button>
+        <button class="menu-toggle" id="menuToggleBtn" onclick="toggleMenuDropdown()">Menu ▼</button>
         <div class="menu-content" id="menuContent">
           <button onclick="showSection('about'); closeMenuDropdown();">About</button>
           <button onclick="showSection('people'); closeMenuDropdown();">People</button>
@@ -1021,7 +1021,7 @@
     <div class="filters-section">
       <!-- Clusters Dropdown -->
       <div class="menu-dropdown">
-        <button class="menu-toggle" onclick="toggleMenu(event, 'clustersMenu')">Clusters ▼</button>
+        <button class="menu-toggle" id="clustersToggleBtn" onclick="toggleMenu(event, 'clustersMenu')">Clusters ▼</button>
         <div class="menu-content" id="clustersMenu">
           <button onclick="toggleClusterEdgeColoring(); closeAllMenus();" id="clusterToggleOption">Cluster edges: On</button>
           <div style="border-top: 1px solid #444; margin: 4px 0;"></div>
@@ -1033,9 +1033,9 @@
 
       <!-- Search Filters Dropdown -->
       <div class="menu-dropdown">
-        <button class="menu-toggle" onclick="toggleMenu(event, 'filtersMenu')">Search Filters ▼</button>
+        <button class="menu-toggle" id="filtersToggleBtn" onclick="toggleMenu(event, 'filtersMenu')">Search Filters ▼</button>
         <div class="menu-content" id="filtersMenu" style="min-width: 220px;">
-          <div style="padding: 8px; color: #aaa; font-size: 12px; text-transform: uppercase; border-bottom: 1px solid #444;">Profession</div>
+          <div style="padding: 8px; color: #aaa; font-size: 12px; text-transform: uppercase; border-bottom: 1px solid #444;" id="filterProfHeading">Profession</div>
           <select id="professionFilter" onchange="filterGraph()" style="width: 100%; padding: 8px; border: none; background-color: #2a2a2a; color: white; cursor: pointer;">
             <option value="">All professions</option>
             <option value="Actor">Actor</option>
@@ -1106,7 +1106,7 @@
             <option value="Writer">Writer</option>
           </select>
           <div style="border-top: 1px solid #444; margin: 8px 0;"></div>
-          <div style="padding: 8px; color: #aaa; font-size: 12px; text-transform: uppercase;">Nationality</div>
+          <div id="filterNatHeading" style="padding: 8px; color: #aaa; font-size: 12px; text-transform: uppercase;">Nationality</div>
           <select id="nationalityFilter" onchange="filterGraph()" style="width: 100%; padding: 8px; border: none; background-color: #2a2a2a; color: white; cursor: pointer;">
             <option value="">All nationalities</option>
             <option value="British">British</option>
