@@ -141,7 +141,7 @@
 
       PEOPLE_TITLE: "People",
       PEOPLE_BODY: `
-      <p><strong>Project Director:</strong> Paula Fayos-Pérez, postdoctoral researcher. PhD in History of Art (University of Cambridge, 2019). Associate member of ARCHE (Université de Strasbourg) and SU+MA (Universidad Complutense de Madrid).</p>
+      <p><strong>Project Director:</strong> Paula Fayos Pérez, postdoctoral researcher. PhD in History of Art (University of Cambridge, 2019). Associate member of ARCHE (Université de Strasbourg) and SU+MA (Universidad Complutense de Madrid).</p>
 
       <p><strong>Scientific Committee:</strong> The content of the Goya Network is periodically reviewed and discussed with the members of a scientific committee composed of external consultants renowned for their scholarly prestige, who provide guidance and advice on specific aspects of the project.</p>
       <ul style="margin-top: 0.5rem; line-height: 1.6;">
@@ -166,7 +166,7 @@
 
       <p><em>The Goya Network</em> builds on these methods, offering an interactive database that maps the social and professional relationships surrounding the Spanish artist Francisco de Goya, focusing on his connections with artists, critics, and collectors in 19th-century Spain and France. Unlike traditional studies of his work, this project emphasizes the relational context that shaped Goya's legacy, offering a novel tool for the study of historical artists' social networks. As a 'living' database, it facilitates cross-disciplinary collaboration and serves as both a research tool and a public resource, providing insight into the scope of Goya's influence and the reception of his work.</p>
 
-      <p><strong>Origin:</strong> This is a research-based digital project developed by Paula Fayos-Pérez as part of her postdoctoral work on Goya's social and professional networks. It is a continuation of the research done during her PhD (University of Cambridge, 2018) <a href="https://www.repository.cam.ac.uk/items/8d9751ce-aca1-4d35-9436-0820ecbc98d4" target="_blank">(repository)</a>, which was later transformed into a book: <a href="https://www.ceeh.es/en/publicacion/goyas-caprichos-in-nineteenth-century-france-politics-of-the-grotesque/" target="_blank"><em>Goya's Caprichos in Nineteenth-Century France. Politics of the Grotesque</em></a> (CEEH, 2024).</p>
+      <p><strong>Origin:</strong> This is a research-based digital project developed by Paula Fayos Pérez as part of her postdoctoral work on Goya's social and professional networks. It is a continuation of the research done during her PhD (University of Cambridge, 2018) <a href="https://www.repository.cam.ac.uk/items/8d9751ce-aca1-4d35-9436-0820ecbc98d4" target="_blank">(repository)</a>, which was later transformed into a book: <a href="https://www.ceeh.es/en/publicacion/goyas-caprichos-in-nineteenth-century-france-politics-of-the-grotesque/" target="_blank"><em>Goya's Caprichos in Nineteenth-Century France. Politics of the Grotesque</em></a> (CEEH, 2024).</p>
 
       <p><strong>Funding:</strong> This project was initiated with the support of a 2024 Leonardo Grant (<a href="https://www.redleonardo.es/beneficiario/paula-fayos-perez/" target="_blank">Beca Leonardo</a>) for Scientific Research and Cultural Creation, funded by <a href="https://www.fbbva.es/" target="_blank">BBVA Foundation.</a> BBVA Foundation takes no responsibility for the opinions, statements and contents of this project, which are entirely the responsibility of its authors.</p>
 
@@ -459,7 +459,7 @@
 
       <p><em>The Goya Network</em> se apoya en estos métodos y ofrece una base de datos interactiva que cartografía las relaciones sociales y profesionales en torno al artista español Francisco de Goya, con especial atención a sus conexiones con artistas, críticos y coleccionistas en la España y la Francia del siglo XIX. A diferencia de los estudios tradicionales centrados en su obra, este proyecto pone el énfasis en el contexto relacional que configuró el legado de Goya, y ofrece una herramienta novedosa para el estudio de las redes sociales de artistas históricos. Como base de datos «viva», facilita la colaboración interdisciplinar y funciona tanto como herramienta de investigación como recurso público, proporcionando una visión del alcance de la influencia de Goya y de la recepción de su obra.</p>
 
-      <p><strong>Origen:</strong> Se trata de un proyecto digital basado en investigación, desarrollado por Paula Fayos-Pérez en el marco de su trabajo postdoctoral sobre las redes sociales y profesionales de Goya. Constituye una continuación de la investigación realizada durante su doctorado (Universidad de Cambridge, 2018) <a href="https://www.repository.cam.ac.uk/items/8d9751ce-aca1-4d35-9436-0820ecbc98d4" target="_blank">(repositorio)</a>, que posteriormente se transformó en un libro: <a href="https://www.ceeh.es/en/publicacion/goyas-caprichos-in-nineteenth-century-france-politics-of-the-grotesque/" target="_blank"><em>Goya’s Caprichos in Nineteenth-Century France. Politics of the Grotesque</em></a> (CEEH, 2024).</p>
+      <p><strong>Origen:</strong> Se trata de un proyecto digital basado en investigación, desarrollado por Paula Fayos Pérez en el marco de su trabajo postdoctoral sobre las redes sociales y profesionales de Goya. Constituye una continuación de la investigación realizada durante su doctorado (Universidad de Cambridge, 2018) <a href="https://www.repository.cam.ac.uk/items/8d9751ce-aca1-4d35-9436-0820ecbc98d4" target="_blank">(repositorio)</a>, que posteriormente se transformó en un libro: <a href="https://www.ceeh.es/en/publicacion/goyas-caprichos-in-nineteenth-century-france-politics-of-the-grotesque/" target="_blank"><em>Goya’s Caprichos in Nineteenth-Century France. Politics of the Grotesque</em></a> (CEEH, 2024).</p>
 
       <p><strong>Financiación:</strong> Este proyecto fue iniciado con el apoyo de una Beca Leonardo 2024 (<a href="https://www.redleonardo.es/beneficiario/paula-fayos-perez/" target="_blank">Beca Leonardo</a>) para Investigación Científica y Creación Cultural, financiada por la <a href="https://www.fbbva.es/" target="_blank">Fundación BBVA.</a> La Fundación BBVA no asume responsabilidad alguna por las opiniones, afirmaciones y contenidos de este proyecto, que son enteramente responsabilidad de sus autores.</p>
 
@@ -965,7 +965,9 @@ function __gnTokenizeList(val) {
   if (Array.isArray(val)) return val.flatMap(__gnTokenizeList);
 
   // Split por comas, punto y coma, slash, etc.
+  // (ignora las aclaraciones entre paréntesis: "painter (from 1855)" => "painter")
   return String(val)
+    .replace(/\([^()]*\)/g, ' ')
     .split(/[,;\/|]/g)
     .map(x => __gnFold(x))
     .filter(Boolean);
@@ -1075,6 +1077,11 @@ function __gnMatchesProfession(nodeProf, selectedProf) {
     if (typeof t === 'function') {
       const tr = __gnFold(t(selectedProf));
       if (tr) __gnVariants(tr).forEach(v => candidates.add(v));
+      // "pintor/a" => también "pintor" y "pintora"
+      if (tr.includes('/a')) {
+        __gnVariants(tr.replace(/\/a\b/g, '')).forEach(v => candidates.add(v));
+        __gnVariants(tr.replace(/o?\/a\b/g, 'a')).forEach(v => candidates.add(v));
+      }
       if (__GN_PROF_SYNONYMS[tr]) {
         __GN_PROF_SYNONYMS[tr].forEach(s => __gnVariants(s).forEach(v => candidates.add(__gnFold(v))));
       }
